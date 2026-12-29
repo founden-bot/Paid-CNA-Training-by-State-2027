@@ -1,0 +1,11 @@
+title: "Paid CNA Training by State, 2027"
+description: "Paid CNA training by state, 2027: open jobs that hire you and train you as a nursing assistant, with each state's training hours, exam, fee and pay. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Paid-CNA-Training-by-State-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
