@@ -7,12 +7,12 @@ description: "6 open jobs in Indiana that hire you and train you as a nursing as
 
 ## Jobs that train you in Indiana
 
-**6 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**6 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 20 more |  | Dec 28 |
-| Theracare | [BNA/CNA Training Class - January 2027](https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list) | Columbia City, Indiana and 6 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Theracare | [BNA/CNA Training Class - January 2027](https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list) | Columbia City, Indiana and 5 more |  | Dec 28 |
 | Franciscan Health | [Patient Care Technician Training Program](https://nursingjobs.now/jobs/franciscan-health/patient-care-technician-training-program?utm_source=github&utm_medium=cna-training-list) | Lafayette, IN |  | Dec 21 |
 | Powers Health | [Nursing Assistant Trainee](https://nursingjobs.now/jobs/powers-health/nursing-assistant-trainee?utm_source=github&utm_medium=cna-training-list) | Munster, IN and 1 more | $8.25-$12/hr | Dec 18 |
 | CommuniCare Health Services | [Nurse Aide in Training, CNA Classes On Us](https://nursingjobs.now/jobs/communicare-health-services/nurse-aide-in-training-cna-classes-on-us?utm_source=github&utm_medium=cna-training-list) | Ronceverte, WV and 18 more |  | Dec 17 |

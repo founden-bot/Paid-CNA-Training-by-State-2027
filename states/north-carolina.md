@@ -7,7 +7,7 @@ description: "How to become a CNA in North Carolina: the state's training hours,
 
 ## Jobs that train you in North Carolina
 
-No open job in North Carolina says so in its title today (read Dec 29, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in North Carolina](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/north-carolina.md).
+No open job in North Carolina says so in its title today (read Dec 30, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in North Carolina](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/north-carolina.md).
 
 ## What the class may cost you
 

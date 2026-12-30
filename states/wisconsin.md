@@ -1,20 +1,19 @@
 ---
 title: "Paid CNA Training in Wisconsin (2027)"
-description: "7 open jobs in Wisconsin that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "6 open jobs in Wisconsin that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Wisconsin (2027)
 
 ## Jobs that train you in Wisconsin
 
-**7 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**6 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UW Health | [March Apprentice - Nursing Assistant](https://nursingjobs.now/jobs/uw-health/march-apprentice-nursing-assistant?utm_source=github&utm_medium=cna-training-list) | Madison, WI | $18.25/hr | Dec 28 |
 | Aspirus Health | [June 28th CNA Training Program](https://nursingjobs.now/jobs/aspirus/june-28th-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 23 |
 | Complete Care at Manitowoc | [CNA Class Candidate Program](https://nursingjobs.now/jobs/complete-care-at-manitowoc/cna-class-candidate-program?utm_source=github&utm_medium=cna-training-list) | Manitowoc, WI | $15/hr | Dec 10 |
-| Hospice Alliance | [Youth Apprenticeship Program, Part-Time Certified Nursing Assistant](https://nursingjobs.now/jobs/hospice-alliance/youth-apprenticeship-program-part-time-certified-nursing-assistant?utm_source=github&utm_medium=cna-training-list) | Pleasant Prairie, WI | $18.36/hr | Dec 2 |
 | Aspirus Health | [June 14th CNA Training Program](https://nursingjobs.now/jobs/aspirus/june-14th-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 14 |
 | Aspirus Health | [June 1st CNA Training Program](https://nursingjobs.now/jobs/aspirus/june-1st-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 14 |
 | Aspirus Health | [March 29th CNA Training Program](https://nursingjobs.now/jobs/aspirus/march-29th-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 14 |

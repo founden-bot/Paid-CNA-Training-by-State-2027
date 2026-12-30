@@ -7,11 +7,11 @@ description: "3 open jobs in Oregon that hire you and train you as a nursing ass
 
 ## Jobs that train you in Oregon
 
-**3 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**3 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 20 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
 | Marquis Companies | [Nursing Assistant Class](https://nursingjobs.now/jobs/marquis-companies/nursing-assistant-class?utm_source=github&utm_medium=cna-training-list) | Portland, OR and 1 more |  | Dec 16 |
 | Marquis Companies | [Nursing Assistant Class - Dare 2 Care](https://nursingjobs.now/jobs/marquis-companies/nursing-assistant-class-dare-2-care?utm_source=github&utm_medium=cna-training-list) | Springfield, OR |  | Dec 7 |
 

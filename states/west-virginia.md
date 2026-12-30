@@ -7,7 +7,7 @@ description: "1 open job in West Virginia that hire you and train you as a nursi
 
 ## Jobs that train you in West Virginia
 
-**1 open job, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**1 open job, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

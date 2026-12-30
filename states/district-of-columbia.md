@@ -7,7 +7,7 @@ description: "How to become a CNA in District of Columbia: the state's training 
 
 ## Jobs that train you in District of Columbia
 
-No open job in District of Columbia says so in its title today (read Dec 29, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in District of Columbia](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/district-of-columbia.md).
+No open job in District of Columbia says so in its title today (read Dec 30, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in District of Columbia](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/district-of-columbia.md).
 
 ## What the class may cost you
 

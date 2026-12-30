@@ -1,13 +1,13 @@
 ---
 title: "Paid CNA Training in South Dakota (2027)"
-description: "7 open jobs in South Dakota that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "6 open jobs in South Dakota that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in South Dakota (2027)
 
 ## Jobs that train you in South Dakota
 
-**7 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**6 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -17,7 +17,6 @@ description: "7 open jobs in South Dakota that hire you and train you as a nursi
 | Sanford Health | [Nursing Assistant Trainee - FT - Days](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-days?utm_source=github&utm_medium=cna-training-list) | Miller, SD and 1 more | $15-$23/hr | Dec 14 |
 | Sanford Health | [Nursing Assistant Trainee - Full Time Evening](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-evening?utm_source=github&utm_medium=cna-training-list) | Canton, SD | $15.00-$25.50/hr | Dec 14 |
 | Sanford Health | [Nursing Assistant Trainee - FT Evenings](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-evenings?utm_source=github&utm_medium=cna-training-list) | De Smet, SD | $17.00/hr | Dec 4 |
-| Sanford Health | [Nursing Assistant CNA Training - PT - Evenings](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-cna-training-pt-evenings?utm_source=github&utm_medium=cna-training-list) | Wagner, SD |  | Nov 27 |
 
 ## What the class may cost you
 

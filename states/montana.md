@@ -7,15 +7,15 @@ description: "5 open jobs in Montana that hire you and train you as a nursing as
 
 ## Jobs that train you in Montana
 
-**5 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The Goodman Group | [CNA Paid Training Class Provided with Position](https://nursingjobs.now/jobs/the-goodman-group/cna-paid-training-class-provided-with-position?utm_source=github&utm_medium=cna-training-list) | Missoula, MT |  | Dec 24 |
+| The Goodman Group | [CNA Paid Training Class Provided with Position](https://nursingjobs.now/jobs/the-goodman-group/cna-paid-training-class-provided-with-position?utm_source=github&utm_medium=cna-training-list) | Missoula, MT | $16/hr | Dec 17 |
 | Continental Care and Rehabilitation | [CNA Training Program](https://nursingjobs.now/jobs/continental-care-and-rehabilitation/cna-training-program?utm_source=github&utm_medium=cna-training-list) | Butte, MT | $21/hr | Dec 17 |
 | Pioneer Care and Rehabilitation | [Free CNA Class](https://nursingjobs.now/jobs/pioneer-care-and-rehabilitation/free-cna-class?utm_source=github&utm_medium=cna-training-list) | Dillon, MT |  | Dec 5 |
 | The Goodman Group | [CNA Paid Training Class with Provided Position](https://nursingjobs.now/jobs/the-goodman-group/cna-paid-training-class-with-provided-position?utm_source=github&utm_medium=cna-training-list) | Missoula, MT | $16/hr | Dec 17 |
-| The Goodman Group | [Full time and PRN Certified Medication Tech II-Training Available](https://nursingjobs.now/jobs/the-goodman-group/full-time-and-prn-certified-medication-tech-ii-training-available?utm_source=github&utm_medium=cna-training-list) | Missoula, MT | $23-$25/hr | Dec 17 |
+| The Goodman Group | [Part-time and PRN Certified Medication Tech II-Training Available](https://nursingjobs.now/jobs/the-goodman-group/part-time-and-prn-certified-medication-tech-ii-training-available?utm_source=github&utm_medium=cna-training-list) | Missoula, MT | $23-$25/hr | Dec 17 |
 
 ## What the class may cost you
 

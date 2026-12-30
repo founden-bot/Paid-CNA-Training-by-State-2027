@@ -1,13 +1,13 @@
 ---
 title: "Paid CNA Training in Texas (2027)"
-description: "10 open jobs in Texas that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "7 open jobs in Texas that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Texas (2027)
 
 ## Jobs that train you in Texas
 
-**10 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**7 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -17,10 +17,7 @@ description: "10 open jobs in Texas that hire you and train you as a nursing ass
 | Avir at Willowcreek | [Nurse Aide Training](https://nursingjobs.now/jobs/avir-at-willowcreek/nurse-aide-training?utm_source=github&utm_medium=cna-training-list) | Abilene, TX |  | Dec 10 |
 | Nexion Health | [Hospitality Aide -Nurse Aide Trainee - Sterling Hills](https://nursingjobs.now/jobs/nexion-health/hospitality-aide-nurse-aide-trainee-sterling-hills?utm_source=github&utm_medium=cna-training-list) | Sweetwater, TX |  | Dec 8 |
 | Avir at Luling | [Certified Nurse Aides-Offering Classes Now](https://nursingjobs.now/jobs/avir-at-luling/certified-nurse-aides-offering-classes-now?utm_source=github&utm_medium=cna-training-list) | Luling, TX |  | Dec 4 |
-| Avir at Walnut Springs | [Non-Certified Nurse Aides-Offering Classes Now](https://nursingjobs.now/jobs/avir-at-walnut-springs/non-certified-nurse-aides-offering-classes-now?utm_source=github&utm_medium=cna-training-list) | Seguin, TX |  | Nov 20 |
 | PACS Group | [Nurses Aide in Training](https://nursingjobs.now/jobs/pacs-group/nurses-aide-in-training?utm_source=github&utm_medium=cna-training-list) | Bangs, TX |  | Dec 22 |
-| Universal Health Services | [Nursing Student/Apprentice Austin Community College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-austin-community-college?utm_source=github&utm_medium=cna-training-list) | Austin, TX |  | Nov 22 |
-| Universal Health Services | [NURSING STUDENT/APPRENTICE Galen College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-galen-college?utm_source=github&utm_medium=cna-training-list) | Austin, TX |  | Nov 22 |
 
 ## What the class may cost you
 

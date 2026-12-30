@@ -1,21 +1,18 @@
 ---
 title: "Paid CNA Training in Washington (2027)"
-description: "5 open jobs in Washington that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "2 open jobs in Washington that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Washington (2027)
 
 ## Jobs that train you in Washington
 
-**5 open jobs, read Dec 29, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026. A student apprentice job is for people already in nursing school.
+**2 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 20 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
 | Olympic View Post Acute | [Tuition Free CNA Academy](https://nursingjobs.now/jobs/olympic-view-post-acute/tuition-free-cna-academy?utm_source=github&utm_medium=cna-training-list) | Port Angeles, WA | $23/hr | Dec 9 |
-| Caldera Care (Spokane, WA) | [CNA/NAC Training Program](https://nursingjobs.now/jobs/caldera-care-spokane-wa/cna-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane, WA | $20/hr | Dec 1 |
-| Caldera Care | [Nursing Assistant Certified (NAC) Training Program](https://nursingjobs.now/jobs/caldera-care/nursing-assistant-certified-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane Valley, WA | $18-$24/hr | Dec 1 |
-| Cogir Management, USA | [Caregiver - CNA / HCA / HCA Trainee](https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-hca-trainee?utm_source=github&utm_medium=cna-training-list) | Wenatchee, WA | $19-$21/hr | Nov 18 |
 
 ## What the class may cost you
 
