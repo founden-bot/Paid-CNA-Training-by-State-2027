@@ -1,13 +1,13 @@
 ---
 title: "Paid CNA Training in Missouri (2027)"
-description: "20 open jobs in Missouri that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "21 open jobs in Missouri that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Missouri (2027)
 
 ## Jobs that train you in Missouri
 
-**20 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**21 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ description: "20 open jobs in Missouri that hire you and train you as a nursing 
 | Washington University in St. Louis | [Patient Care Associate (Trainee) - Orthopedic Surgery](https://nursingjobs.now/jobs/washington-university-in-st-louis/patient-care-associate-trainee-orthopedic-surgery?utm_source=github&utm_medium=cna-training-list) | Chesterfield, MO | $15.25-$21.33/hr | Dec 23 |
 | Crown Care Center | [CNA / NA Classes](https://nursingjobs.now/jobs/crown-care-center/cna-na-classes?utm_source=github&utm_medium=cna-training-list) | Harrisonville, MO | $15-$16/hr | Dec 10 |
 | Citizens Memorial | [Student Nurse Apprentice](https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=cna-training-list) | Bolivar, MO |  | Dec 4 |
+| The Delmar Gardens Family | [Nurse Aide Trainee (NAT) - Fenton](https://nursingjobs.now/jobs/the-delmar-gardens-family/nurse-aide-trainee-nat-fenton?utm_source=github&utm_medium=cna-training-list) | Fenton, MO |  | Nov 17 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant or Nurse Assistant Trainee - 5E CCU-MICU - Day Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-nurse-assistant-trainee-5e-ccu-micu-day-shift?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 23 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or NA Trainee - 3rd Floor Tower Cardiac - Night Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-3rd-floor-tower-cardiac-night?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 21 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Pulmonary 300 E South - Night Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-pulmonary-300-e-south-night-shift?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 21 |

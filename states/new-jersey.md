@@ -1,17 +1,18 @@
 ---
 title: "Paid CNA Training in New Jersey (2027)"
-description: "3 open jobs in New Jersey that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "4 open jobs in New Jersey that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in New Jersey (2027)
 
 ## Jobs that train you in New Jersey
 
-**3 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**4 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | United Methodist Communities | [CNA In Training](https://nursingjobs.now/jobs/united-methodist-communities/cna-in-training?utm_source=github&utm_medium=cna-training-list) | Ocean City, NJ | $17-$23/hr | Dec 4 |
+| Complete Care at Barn Hill | [CNA Class FREE!](https://nursingjobs.now/jobs/complete-care-at-barn-hill/cna-class-free?utm_source=github&utm_medium=cna-training-list) | Newton, NJ | $18/hr | Nov 23 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Voorhees, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-voorhees-nj?utm_source=github&utm_medium=cna-training-list) | Voorhees Township, NJ | $17-$27/hr | Dec 23 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Egg Harbor Twp, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-egg-harbor-twp-nj?utm_source=github&utm_medium=cna-training-list) | Egg Harbor Township, NJ | $17.00-$27.00/hr | Dec 8 |
 

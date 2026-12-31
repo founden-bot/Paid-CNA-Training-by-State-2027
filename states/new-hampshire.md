@@ -1,19 +1,21 @@
 ---
 title: "Paid CNA (LNA) Training in New Hampshire (2027)"
-description: "3 open jobs in New Hampshire that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "5 open jobs in New Hampshire that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA (LNA) Training in New Hampshire (2027)
 
 ## Jobs that train you in New Hampshire
 
-**3 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | GreenTree Healthcare Management | [Licensed Nursing Assistant --Free Training!](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-nursing-assistant-free-training?utm_source=github&utm_medium=cna-training-list) | Portsmouth, NH |  | Dec 24 |
+| North Country Healthcare | [LNA Apprentice (Full Time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/lna-apprentice-full-time-onsite?utm_source=github&utm_medium=cna-training-list) | Colebrook, NH and 1 more | $17.34/hr | Nov 30 |
 | Fresenius Medical Care | [Patient Care Technician - PCT Training Provided - Concord, NH](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-concord-nh?utm_source=github&utm_medium=cna-training-list) | Concord, NH |  | Dec 16 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Portsmouth, NH](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-portsmouth-nh?utm_source=github&utm_medium=cna-training-list) | Portsmouth, NH |  | Dec 10 |
+| Fresenius Medical Care | [Patient Care Technician - PCT Training Provided - Lebanon, NH](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-lebanon-nh?utm_source=github&utm_medium=cna-training-list) | Lebanon, NH |  | Nov 30 |
 
 ## What the class may cost you
 

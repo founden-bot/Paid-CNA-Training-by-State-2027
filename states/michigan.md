@@ -1,19 +1,20 @@
 ---
 title: "Paid CNA Training in Michigan (2027)"
-description: "3 open jobs in Michigan that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "4 open jobs in Michigan that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Michigan (2027)
 
 ## Jobs that train you in Michigan
 
-**3 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**4 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Ciena Healthcare | [Nurse Aide in Training](https://nursingjobs.now/jobs/ciena-healthcare/nurse-aide-in-training?utm_source=github&utm_medium=cna-training-list) | Whitmore Lake, MI and 2 more |  | Dec 22 |
 | Trinity Health | [Muskegon Patient Care Assistant- PCA Trainee Program](https://nursingjobs.now/jobs/trinity-health/muskegon-patient-care-assistant-pca-trainee-program?utm_source=github&utm_medium=cna-training-list) | Muskegon, MI |  | Dec 17 |
 | Corewell Health | [CNA Apprentice](https://nursingjobs.now/jobs/corewell-health/cna-apprentice?utm_source=github&utm_medium=cna-training-list) | Grand Rapids, MI |  | Dec 4 |
+| Bay Bluffs - Emmet County Medical Care Facility | [Certified Nursing Assistant (CNA) In Training](https://nursingjobs.now/jobs/bay-bluffs-emmet-county-medical-care-facility/certified-nursing-assistant-cna-in-training?utm_source=github&utm_medium=cna-training-list) | Harbor Springs, MI | $17.25-$21.20/hr | Nov 16 |
 
 ## What the class may cost you
 

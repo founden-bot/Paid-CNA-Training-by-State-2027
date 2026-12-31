@@ -2,7 +2,7 @@
 
 Jobs that hire you first and train you as a certified nursing assistant (CNA) or patient care technician while you are paid, and what each state asks for: training hours, exam, fee and pay.
 
-**152 open jobs at 72 employers in 36 states say in their title that they train you. Updated Dec 30, 2026.**
+**178 open jobs at 82 employers in 36 states say in their title that they train you. Updated Dec 30, 2026.**
 
 **A nursing home certified for Medicare or Medicaid may not charge you for the class or its books if you work there, or hold its job offer, on the day the class starts. If you paid for a class yourself and a nursing home hires you within 12 months of finishing it, the state has to pay your costs back in parts while you work.** That is federal law: [42 CFR 483.152(c)](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-D/section-483.152). It does not cover hospitals or home care, so ask those before you sign.
 
@@ -22,7 +22,7 @@ Pay is what a nursing assistant earns in the middle, an hour (US Bureau of Labor
 | [Alaska](states/alaska.md) | 2 | 140 | Credentia | $30 written or oral, $30 skills | $22.29 |
 | [Arizona](states/arizona.md) |  | 120 | Headmaster (D&S Diversified) |  | $21.53 |
 | [Arkansas](states/arkansas.md) |  | 90 | Headmaster (D&S Diversified) |  | $16.55 |
-| [California](states/california.md) | 2 | 160 | Credentia | $120 written and skills ($135 oral and skills); retakes $40 written, $55 oral, $80 skills | $22.90 |
+| [California](states/california.md) | 4 | 160 | Credentia | $120 written and skills ($135 oral and skills); retakes $40 written, $55 oral, $80 skills | $22.90 |
 | [Colorado](states/colorado.md) | 2 | 75 | Credentia | $145 for both parts, $50 written only, $95 skills only | $22.78 |
 | [Connecticut](states/connecticut.md) |  | 100 | Prometric |  | $21.53 |
 | [Delaware](states/delaware.md) | 3 | 75 (federal minimum) | Prometric |  | $20.21 |
@@ -40,15 +40,15 @@ Pay is what a nursing assistant earns in the middle, an hour (US Bureau of Labor
 | [Maine](states/maine.md) |  | 130 | Maine CNA Registry / Approved Training Programs |  | $22.63 |
 | [Maryland](states/maryland.md) | 1 | 100 | Credentia or Headmaster (D&S Diversified) |  | $20.79 |
 | [Massachusetts](states/massachusetts.md) | 9 | 75 | Headmaster (D&S Diversified) | $100 for both parts, $30 written only | $22.44 |
-| [Michigan](states/michigan.md) | 3 | 75 | Headmaster (D&S Diversified) | $175 for both parts, first try | $19.03 |
-| [Minnesota](states/minnesota.md) | 4 | 75 | Headmaster (D&S Diversified) |  | $22.44 |
+| [Michigan](states/michigan.md) | 4 | 75 | Headmaster (D&S Diversified) | $175 for both parts, first try | $19.03 |
+| [Minnesota](states/minnesota.md) | 5 | 75 | Headmaster (D&S Diversified) |  | $22.44 |
 | [Mississippi](states/mississippi.md) |  | 75 (federal minimum) | Headmaster (D&S Diversified) | $35 written, $100 skills | $15.15 |
-| [Missouri](states/missouri.md) | 20 | 175 | Headmaster (D&S Diversified) | $32 written, $103 skills | $18.11 |
+| [Missouri](states/missouri.md) | 21 | 175 | Headmaster (D&S Diversified) | $32 written, $103 skills | $18.11 |
 | [Montana](states/montana.md) | 5 | 75 (federal minimum) | Headmaster (D&S Diversified) | $20 written, $77 skills | $19.67 |
 | [Nebraska](states/nebraska.md) |  | 75 |  |  | $19.23 |
-| [Nevada](states/nevada.md) | 2 | 75 | Headmaster (D&S Diversified) | $75 written, $90 skills | $21.87 |
-| [New Hampshire](states/new-hampshire.md) | 3 | 100 | Excel Testing |  | $23.02 |
-| [New Jersey](states/new-jersey.md) | 3 | 90 | PSI (written test) and Headmaster (D&S Diversified) (skills test) |  | $22.52 |
+| [Nevada](states/nevada.md) | 3 | 75 | Headmaster (D&S Diversified) | $75 written, $90 skills | $21.87 |
+| [New Hampshire](states/new-hampshire.md) | 5 | 100 | Excel Testing |  | $23.02 |
+| [New Jersey](states/new-jersey.md) | 4 | 90 | PSI (written test) and Headmaster (D&S Diversified) (skills test) |  | $22.52 |
 | [New Mexico](states/new-mexico.md) |  | 75 | Headmaster (D&S Diversified) | $40 written, $100 skills | $18.94 |
 | [New York](states/new-york.md) | 33 | 75 (federal minimum) | Prometric | $115 first try written and skills ($135 oral and skills); retakes $57 written, $67 oral, $68 skills | $23.36 |
 | [North Carolina](states/north-carolina.md) |  | 75 (federal minimum) | Credentia |  | $18.49 |
@@ -56,18 +56,18 @@ Pay is what a nursing assistant earns in the middle, an hour (US Bureau of Labor
 | [Ohio](states/ohio.md) | 3 | 75 | Headmaster (D&S Diversified) | $30 written ($40 audio), $90 skills | $18.76 |
 | [Oklahoma](states/oklahoma.md) |  | 75 | Headmaster (D&S Diversified) |  | $17.27 |
 | [Oregon](states/oregon.md) | 3 | 105 | TMU (or.tmutest.com) | Retake: $25 written, $45 skills | $23.96 |
-| [Pennsylvania](states/pennsylvania.md) | 14 | 75 (federal minimum) | Credentia | $135 written or oral and skills; retakes $50 written or oral, $85 skills | $21.44 |
+| [Pennsylvania](states/pennsylvania.md) | 21 | 75 (federal minimum) | Credentia | $135 written or oral and skills; retakes $50 written or oral, $85 skills | $21.44 |
 | [Rhode Island](states/rhode-island.md) | 2 | 120 | Credentia |  | $22.33 |
-| [South Carolina](states/south-carolina.md) | 4 | 100 | Credentia |  | $17.90 |
-| [South Dakota](states/south-dakota.md) | 6 | 75 | Headmaster (D&S Diversified) | $45 for the first written test | $18.65 |
+| [South Carolina](states/south-carolina.md) | 5 | 100 | Credentia |  | $17.90 |
+| [South Dakota](states/south-dakota.md) | 7 | 75 | Headmaster (D&S Diversified) | $45 for the first written test | $18.65 |
 | [Tennessee](states/tennessee.md) | 4 | 75 | Credentia | $35 written or oral, $87 skills | $18.27 |
-| [Texas](states/texas.md) | 7 | 100 | Prometric | $33 written or oral, $92 clinical skills | $18.03 |
+| [Texas](states/texas.md) | 10 | 100 | Prometric | $33 written or oral, $92 clinical skills | $18.03 |
 | [Utah](states/utah.md) |  | 100 | Utah Nursing Assistant Registry (TMU) |  | $19.15 |
 | [Vermont](states/vermont.md) | 1 | 75 | Excel Testing |  | $22.66 |
-| [Virginia](states/virginia.md) | 4 | 140 | Credentia | $45 written or oral, $95 skills | $20.77 |
-| [Washington](states/washington.md) | 2 | 108 | Credentia | $55 written or oral | $23.65 |
+| [Virginia](states/virginia.md) | 5 | 140 | Credentia | $45 written or oral, $95 skills | $20.77 |
+| [Washington](states/washington.md) | 5 | 108 | Credentia | $55 written or oral | $23.65 |
 | [West Virginia](states/west-virginia.md) | 1 | 120 | Professional Healthcare Development (PHD) | $140 written and skills ($180 oral); retakes $55 written, $85 skills, $90 oral | $17.66 |
-| [Wisconsin](states/wisconsin.md) | 6 | 75 | Headmaster (D&S Diversified) |  | $21.70 |
+| [Wisconsin](states/wisconsin.md) | 7 | 75 | Headmaster (D&S Diversified) |  | $21.70 |
 | [Wyoming](states/wyoming.md) | 1 | 75 (federal minimum) | Headmaster (D&S Diversified) | $32 written, $95 skills | $18.83 |
 
 Some states use another name: LNA in Arizona, SRNA in Kentucky, LNA in New Hampshire, STNA in Ohio, LNA in Vermont.
@@ -95,6 +95,8 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 |---|---|---|---|---|
 | PACS Group | [Nurse Aide in Training](https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training?utm_source=github&utm_medium=cna-training-list) | Auburn, CA and 3 more |  | Dec 28 |
 | PACS Group | [Nursing Assistant Training](https://nursingjobs.now/jobs/pacs-group/nursing-assistant-training?utm_source=github&utm_medium=cna-training-list) | Ukiah, CA |  | Dec 16 |
+| PACS Group | [Nursing Assistant Trainee](https://nursingjobs.now/jobs/pacs-group/nursing-assistant-trainee?utm_source=github&utm_medium=cna-training-list) | Grass Valley, CA |  | Dec 1 |
+| PACS Group | [Nurse Aide in Training- Tuition Paid by Employer!](https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-tuition-paid-by-employer?utm_source=github&utm_medium=cna-training-list) | Placerville, CA | $20/hr | Nov 17 |
 
 ### Colorado
 
@@ -180,6 +182,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Ciena Healthcare | [Nurse Aide in Training](https://nursingjobs.now/jobs/ciena-healthcare/nurse-aide-in-training?utm_source=github&utm_medium=cna-training-list) | Whitmore Lake, MI and 2 more |  | Dec 22 |
 | Trinity Health | [Muskegon Patient Care Assistant- PCA Trainee Program](https://nursingjobs.now/jobs/trinity-health/muskegon-patient-care-assistant-pca-trainee-program?utm_source=github&utm_medium=cna-training-list) | Muskegon, MI |  | Dec 17 |
 | Corewell Health | [CNA Apprentice](https://nursingjobs.now/jobs/corewell-health/cna-apprentice?utm_source=github&utm_medium=cna-training-list) | Grand Rapids, MI |  | Dec 4 |
+| Bay Bluffs - Emmet County Medical Care Facility | [Certified Nursing Assistant (CNA) In Training](https://nursingjobs.now/jobs/bay-bluffs-emmet-county-medical-care-facility/certified-nursing-assistant-cna-in-training?utm_source=github&utm_medium=cna-training-list) | Harbor Springs, MI | $17.25-$21.20/hr | Nov 16 |
 
 ### Minnesota
 
@@ -189,6 +192,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Cura Health | [Nursing Aide in Training (NAT) at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/nursing-aide-in-training-nat-at-cura-of-sauk-centre?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 18 |
 | Cura Health | [Nurse Aide in Training - Cura of Long Prairie](https://nursingjobs.now/jobs/cura-health/nurse-aide-in-training-cura-of-long-prairie?utm_source=github&utm_medium=cna-training-list) | Long Prairie, Minnesota | $19.25/hr | Dec 17 |
 | Cura Health | [Nursing Assistant in Training (NAT) Positions at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/nursing-assistant-in-training-nat-positions-at-cura-of-sauk-centre?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 4 |
+| Cura Health | [Nursing Assistant Training - OPPORTUNITY](https://nursingjobs.now/jobs/cura-health/nursing-assistant-training-opportunity?utm_source=github&utm_medium=cna-training-list) | Onamia, Minnesota |  | Dec 1 |
 
 ### Missouri
 
@@ -200,6 +204,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Washington University in St. Louis | [Patient Care Associate (Trainee) - Orthopedic Surgery](https://nursingjobs.now/jobs/washington-university-in-st-louis/patient-care-associate-trainee-orthopedic-surgery?utm_source=github&utm_medium=cna-training-list) | Chesterfield, MO | $15.25-$21.33/hr | Dec 23 |
 | Crown Care Center | [CNA / NA Classes](https://nursingjobs.now/jobs/crown-care-center/cna-na-classes?utm_source=github&utm_medium=cna-training-list) | Harrisonville, MO | $15-$16/hr | Dec 10 |
 | Citizens Memorial | [Student Nurse Apprentice](https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=cna-training-list) | Bolivar, MO |  | Dec 4 |
+| The Delmar Gardens Family | [Nurse Aide Trainee (NAT) - Fenton](https://nursingjobs.now/jobs/the-delmar-gardens-family/nurse-aide-trainee-nat-fenton?utm_source=github&utm_medium=cna-training-list) | Fenton, MO |  | Nov 17 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant or Nurse Assistant Trainee - 5E CCU-MICU - Day Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-nurse-assistant-trainee-5e-ccu-micu-day-shift?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 23 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or NA Trainee - 3rd Floor Tower Cardiac - Night Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-3rd-floor-tower-cardiac-night?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 21 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Pulmonary 300 E South - Night Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-pulmonary-300-e-south-night-shift?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 21 |
@@ -231,20 +236,24 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 |---|---|---|---|---|
 | Universal Health Services | [Nursing Student Apprentice MS Tele V (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-v-per-diem-varied?utm_source=github&utm_medium=cna-training-list) | Henderson, NV | $18/hr | Dec 15 |
 | Universal Health Services | [Nursing Student Apprentice IMC (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-imc-per-diem-varied?utm_source=github&utm_medium=cna-training-list) | Henderson, NV | $18/hr | Dec 6 |
+| Universal Health Services | [Nursing Student Apprentice MS Tele 4E (Per Diem Days)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-4e-per-diem-days?utm_source=github&utm_medium=cna-training-list) | Henderson, NV | $18/hr | Dec 1 |
 
 ### New Hampshire
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | GreenTree Healthcare Management | [Licensed Nursing Assistant --Free Training!](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-nursing-assistant-free-training?utm_source=github&utm_medium=cna-training-list) | Portsmouth, NH |  | Dec 24 |
+| North Country Healthcare | [LNA Apprentice (Full Time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/lna-apprentice-full-time-onsite?utm_source=github&utm_medium=cna-training-list) | Colebrook, NH and 1 more | $17.34/hr | Nov 30 |
 | Fresenius Medical Care | [Patient Care Technician - PCT Training Provided - Concord, NH](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-concord-nh?utm_source=github&utm_medium=cna-training-list) | Concord, NH |  | Dec 16 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Portsmouth, NH](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-portsmouth-nh?utm_source=github&utm_medium=cna-training-list) | Portsmouth, NH |  | Dec 10 |
+| Fresenius Medical Care | [Patient Care Technician - PCT Training Provided - Lebanon, NH](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-lebanon-nh?utm_source=github&utm_medium=cna-training-list) | Lebanon, NH |  | Nov 30 |
 
 ### New Jersey
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | United Methodist Communities | [CNA In Training](https://nursingjobs.now/jobs/united-methodist-communities/cna-in-training?utm_source=github&utm_medium=cna-training-list) | Ocean City, NJ | $17-$23/hr | Dec 4 |
+| Complete Care at Barn Hill | [CNA Class FREE!](https://nursingjobs.now/jobs/complete-care-at-barn-hill/cna-class-free?utm_source=github&utm_medium=cna-training-list) | Newton, NJ | $18/hr | Nov 23 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Voorhees, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-voorhees-nj?utm_source=github&utm_medium=cna-training-list) | Voorhees Township, NJ | $17-$27/hr | Dec 23 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Egg Harbor Twp, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-egg-harbor-twp-nj?utm_source=github&utm_medium=cna-training-list) | Egg Harbor Township, NJ | $17.00-$27.00/hr | Dec 8 |
 
@@ -322,11 +331,18 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Loyalhanna Care Center | [CNA Training Classes](https://nursingjobs.now/jobs/loyalhanna-care-center/cna-training-classes?utm_source=github&utm_medium=cna-training-list) | Latrobe, PA |  | Dec 17 |
 | Penn State Health | [Patient Care Assistant Trainee Teamsters - Contingency Staff](https://nursingjobs.now/jobs/penn-state-health/patient-care-assistant-trainee-teamsters-contingency-staff?utm_source=github&utm_medium=cna-training-list) | Hershey, PA |  | Dec 17 |
 | LakeHouse Senior Living | [Med Tech Midnight shift- WILL TRAIN - Latrobe, PA](https://nursingjobs.now/jobs/lakehouse-senior-living/med-tech-midnight-shift-will-train-latrobe-pa?utm_source=github&utm_medium=cna-training-list) | Latrobe, PA | $17-$19/hr | Dec 16 |
+| William Penn Care Center | [Certified Nursing Assistant Classes](https://nursingjobs.now/jobs/william-penn-care-center/certified-nursing-assistant-classes?utm_source=github&utm_medium=cna-training-list) | Jeannette, PA |  | Dec 4 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Latrobe, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-latrobe-pa?utm_source=github&utm_medium=cna-training-list) | Latrobe, PA |  | Dec 24 |
+| LifePoint Health | [Certified Nurses Aide Apprentice](https://nursingjobs.now/jobs/lifepoint-health/certified-nurses-aide-apprentice?utm_source=github&utm_medium=cna-training-list) | Langhorne, PA |  | Nov 16 |
 | Concordia Lutheran Ministries | [Certified Nursing Assistant ( CNA ) - Train for Free](https://nursingjobs.now/jobs/concordia-lutheran-ministries/certified-nursing-assistant-cna-train-for-free?utm_source=github&utm_medium=cna-training-list) | Cabot, PA | $17.50/hr | Dec 15 |
 | UPMC | [CNA Trainee, LYCO CTC Co-op](https://nursingjobs.now/jobs/upmc/cna-trainee-lyco-ctc-co-op?utm_source=github&utm_medium=cna-training-list) | Muncy, PA | $20-$30.17/hr | Dec 9 |
+| Penn State Health | [Trainee PCA - 5 Acute Care Surgical Specialties](https://nursingjobs.now/jobs/penn-state-health/trainee-pca-5-acute-care-surgical-specialties?utm_source=github&utm_medium=cna-training-list) | Hershey, PA |  | Nov 24 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Schnecksville, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-schnecksville-pa?utm_source=github&utm_medium=cna-training-list) | Schnecksville, PA |  | Dec 11 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Uniontown, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-uniontown-pa?utm_source=github&utm_medium=cna-training-list) | Uniontown, PA |  | Dec 10 |
+| Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Stroudsburg, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-stroudsburg-pa?utm_source=github&utm_medium=cna-training-list) | Stroudsburg, PA |  | Dec 1 |
+| Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Sellersville, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-sellersville-pa?utm_source=github&utm_medium=cna-training-list) | Sellersville, PA |  | Dec 1 |
+| Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Reading, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-reading-pa?utm_source=github&utm_medium=cna-training-list) | Reading, PA |  | Dec 1 |
+| Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Wind Gap, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-wind-gap-pa?utm_source=github&utm_medium=cna-training-list) | Wind Gap, PA |  | Nov 17 |
 
 ### Rhode Island
 
@@ -343,6 +359,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | MUSC Health | [PCT/CNA Apprenticeship Program- MUSC Health Midlands](https://nursingjobs.now/jobs/musc-health/pct-cna-apprenticeship-program-musc-health-midlands?utm_source=github&utm_medium=cna-training-list) | Columbia, SC | $15.00/hr | Dec 22 |
 | Spartanburg Regional Healthcare System | [Certified Nursing Assistant (CNA) Course](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/certified-nursing-assistant-cna-course?utm_source=github&utm_medium=cna-training-list) | Union, SC |  | Dec 17 |
 | MUSC Health | [Nurse Assistant - Apprentice, PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-apprentice-prn?utm_source=github&utm_medium=cna-training-list) | Lancaster, SC |  | Dec 9 |
+| MUSC Health | [Nurse Assistant - Apprenticeship, PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-apprenticeship-prn?utm_source=github&utm_medium=cna-training-list) | Florence, SC |  | Nov 30 |
 
 ### South Dakota
 
@@ -354,6 +371,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Sanford Health | [Nursing Assistant Trainee - FT - Days](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-days?utm_source=github&utm_medium=cna-training-list) | Miller, SD and 1 more | $15-$23/hr | Dec 14 |
 | Sanford Health | [Nursing Assistant Trainee - Full Time Evening](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-evening?utm_source=github&utm_medium=cna-training-list) | Canton, SD | $15.00-$25.50/hr | Dec 14 |
 | Sanford Health | [Nursing Assistant Trainee - FT Evenings](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-evenings?utm_source=github&utm_medium=cna-training-list) | De Smet, SD | $17.00/hr | Dec 4 |
+| Sanford Health | [Nursing Assistant CNA Training - PT - Evenings](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-cna-training-pt-evenings?utm_source=github&utm_medium=cna-training-list) | Wagner, SD |  | Nov 27 |
 
 ### Tennessee
 
@@ -374,7 +392,10 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Avir at Willowcreek | [Nurse Aide Training](https://nursingjobs.now/jobs/avir-at-willowcreek/nurse-aide-training?utm_source=github&utm_medium=cna-training-list) | Abilene, TX |  | Dec 10 |
 | Nexion Health | [Hospitality Aide -Nurse Aide Trainee - Sterling Hills](https://nursingjobs.now/jobs/nexion-health/hospitality-aide-nurse-aide-trainee-sterling-hills?utm_source=github&utm_medium=cna-training-list) | Sweetwater, TX |  | Dec 8 |
 | Avir at Luling | [Certified Nurse Aides-Offering Classes Now](https://nursingjobs.now/jobs/avir-at-luling/certified-nurse-aides-offering-classes-now?utm_source=github&utm_medium=cna-training-list) | Luling, TX |  | Dec 4 |
+| Avir at Walnut Springs | [Non-Certified Nurse Aides-Offering Classes Now](https://nursingjobs.now/jobs/avir-at-walnut-springs/non-certified-nurse-aides-offering-classes-now?utm_source=github&utm_medium=cna-training-list) | Seguin, TX |  | Nov 20 |
 | PACS Group | [Nurses Aide in Training](https://nursingjobs.now/jobs/pacs-group/nurses-aide-in-training?utm_source=github&utm_medium=cna-training-list) | Bangs, TX |  | Dec 22 |
+| Universal Health Services | [Nursing Student/Apprentice Austin Community College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-austin-community-college?utm_source=github&utm_medium=cna-training-list) | Austin, TX |  | Nov 22 |
+| Universal Health Services | [NURSING STUDENT/APPRENTICE Galen College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-galen-college?utm_source=github&utm_medium=cna-training-list) | Austin, TX |  | Nov 22 |
 
 ### Vermont
 
@@ -390,6 +411,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Riverside Health | [Riverside's Lifelong Health Earn and Learn Nurse Aide Program (Hospitality Assistant to CNA)- Sanders](https://nursingjobs.now/jobs/riverside-health/riverside-s-lifelong-health-earn-and-learn-nurse-aide-program-hospitality-assistant-to?utm_source=github&utm_medium=cna-training-list) | Sanders, Virginia and 2 more | $15.60-$20.25/hr | Dec 11 |
 | Bon Secours | [Patient Care Technician Trainee- Med Surg - Memorial Regional Medical Center](https://nursingjobs.now/jobs/bon-secours/patient-care-technician-trainee-med-surg-memorial-regional-medical-center?utm_source=github&utm_medium=cna-training-list) | Mechanicsville, VA |  | Dec 4 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Warrenton, VA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-warrenton-va?utm_source=github&utm_medium=cna-training-list) | Warrenton, VA | $18-$30/hr | Dec 23 |
+| Riverside Health | [N.E.A.T. - Nurse Extern Advancement Training Program](https://nursingjobs.now/jobs/riverside-health/n-e-a-t-nurse-extern-advancement-training-program?utm_source=github&utm_medium=cna-training-list) | Newport News, Virginia | $18.00/hr | Nov 16 |
 
 ### Washington
 
@@ -397,6 +419,9 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 |---|---|---|---|---|
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
 | Olympic View Post Acute | [Tuition Free CNA Academy](https://nursingjobs.now/jobs/olympic-view-post-acute/tuition-free-cna-academy?utm_source=github&utm_medium=cna-training-list) | Port Angeles, WA | $23/hr | Dec 9 |
+| Caldera Care (Spokane, WA) | [CNA/NAC Training Program](https://nursingjobs.now/jobs/caldera-care-spokane-wa/cna-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane, WA | $20/hr | Dec 1 |
+| Caldera Care | [Nursing Assistant Certified (NAC) Training Program](https://nursingjobs.now/jobs/caldera-care/nursing-assistant-certified-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane Valley, WA | $18-$24/hr | Dec 1 |
+| Cogir Management, USA | [Caregiver - CNA / HCA / HCA Trainee](https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-hca-trainee?utm_source=github&utm_medium=cna-training-list) | Wenatchee, WA | $19-$21/hr | Nov 18 |
 
 ### West Virginia
 
@@ -411,6 +436,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | UW Health | [March Apprentice - Nursing Assistant](https://nursingjobs.now/jobs/uw-health/march-apprentice-nursing-assistant?utm_source=github&utm_medium=cna-training-list) | Madison, WI | $18.25/hr | Dec 28 |
 | Aspirus Health | [June 28th CNA Training Program](https://nursingjobs.now/jobs/aspirus/june-28th-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 23 |
 | Complete Care at Manitowoc | [CNA Class Candidate Program](https://nursingjobs.now/jobs/complete-care-at-manitowoc/cna-class-candidate-program?utm_source=github&utm_medium=cna-training-list) | Manitowoc, WI | $15/hr | Dec 10 |
+| Hospice Alliance | [Youth Apprenticeship Program, Part-Time Certified Nursing Assistant](https://nursingjobs.now/jobs/hospice-alliance/youth-apprenticeship-program-part-time-certified-nursing-assistant?utm_source=github&utm_medium=cna-training-list) | Pleasant Prairie, WI | $18.36/hr | Dec 2 |
 | Aspirus Health | [June 14th CNA Training Program](https://nursingjobs.now/jobs/aspirus/june-14th-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 14 |
 | Aspirus Health | [June 1st CNA Training Program](https://nursingjobs.now/jobs/aspirus/june-1st-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 14 |
 | Aspirus Health | [March 29th CNA Training Program](https://nursingjobs.now/jobs/aspirus/march-29th-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Wausau, WI |  | Dec 14 |

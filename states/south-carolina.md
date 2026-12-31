@@ -1,13 +1,13 @@
 ---
 title: "Paid CNA Training in South Carolina (2027)"
-description: "4 open jobs in South Carolina that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "5 open jobs in South Carolina that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in South Carolina (2027)
 
 ## Jobs that train you in South Carolina
 
-**4 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ description: "4 open jobs in South Carolina that hire you and train you as a nur
 | MUSC Health | [PCT/CNA Apprenticeship Program- MUSC Health Midlands](https://nursingjobs.now/jobs/musc-health/pct-cna-apprenticeship-program-musc-health-midlands?utm_source=github&utm_medium=cna-training-list) | Columbia, SC | $15.00/hr | Dec 22 |
 | Spartanburg Regional Healthcare System | [Certified Nursing Assistant (CNA) Course](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/certified-nursing-assistant-cna-course?utm_source=github&utm_medium=cna-training-list) | Union, SC |  | Dec 17 |
 | MUSC Health | [Nurse Assistant - Apprentice, PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-apprentice-prn?utm_source=github&utm_medium=cna-training-list) | Lancaster, SC |  | Dec 9 |
+| MUSC Health | [Nurse Assistant - Apprenticeship, PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-apprenticeship-prn?utm_source=github&utm_medium=cna-training-list) | Florence, SC |  | Nov 30 |
 
 ## What the class may cost you
 

@@ -1,18 +1,19 @@
 ---
 title: "Paid CNA Training in Nevada (2027)"
-description: "2 open jobs in Nevada that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "3 open jobs in Nevada that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Nevada (2027)
 
 ## Jobs that train you in Nevada
 
-**2 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**3 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Universal Health Services | [Nursing Student Apprentice MS Tele V (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-v-per-diem-varied?utm_source=github&utm_medium=cna-training-list) | Henderson, NV | $18/hr | Dec 15 |
 | Universal Health Services | [Nursing Student Apprentice IMC (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-imc-per-diem-varied?utm_source=github&utm_medium=cna-training-list) | Henderson, NV | $18/hr | Dec 6 |
+| Universal Health Services | [Nursing Student Apprentice MS Tele 4E (Per Diem Days)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-4e-per-diem-days?utm_source=github&utm_medium=cna-training-list) | Henderson, NV | $18/hr | Dec 1 |
 
 ## What the class may cost you
 
