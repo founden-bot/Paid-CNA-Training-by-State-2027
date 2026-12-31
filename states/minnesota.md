@@ -1,20 +1,18 @@
 ---
 title: "Paid CNA Training in Minnesota (2027)"
-description: "5 open jobs in Minnesota that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "3 open jobs in Minnesota that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Minnesota (2027)
 
 ## Jobs that train you in Minnesota
 
-**5 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**3 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [Nursing Assistant Trainee - Full Time Days - Luverne LTC](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-days-luverne-ltc?utm_source=github&utm_medium=cna-training-list) | Luverne, MN | $19.09/hr | Dec 22 |
-| Cura Health | [Nursing Aide in Training (NAT) at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/nursing-aide-in-training-nat-at-cura-of-sauk-centre?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 18 |
+| Cura Health | [Full-Time Evening Nursing Assistant in Training (NAT)](https://nursingjobs.now/jobs/cura-health/full-time-evening-nursing-assistant-in-training-nat?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 30 |
 | Cura Health | [Nurse Aide in Training - Cura of Long Prairie](https://nursingjobs.now/jobs/cura-health/nurse-aide-in-training-cura-of-long-prairie?utm_source=github&utm_medium=cna-training-list) | Long Prairie, Minnesota | $19.25/hr | Dec 17 |
-| Cura Health | [Nursing Assistant in Training (NAT) Positions at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/nursing-assistant-in-training-nat-positions-at-cura-of-sauk-centre?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 4 |
 | Cura Health | [Nursing Assistant Training - OPPORTUNITY](https://nursingjobs.now/jobs/cura-health/nursing-assistant-training-opportunity?utm_source=github&utm_medium=cna-training-list) | Onamia, Minnesota |  | Dec 1 |
 
 ## What the class may cost you

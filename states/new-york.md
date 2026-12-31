@@ -1,16 +1,17 @@
 ---
 title: "Paid CNA Training in New York (2027)"
-description: "33 open jobs in New York that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "32 open jobs in New York that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in New York (2027)
 
 ## Jobs that train you in New York
 
-**33 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**32 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Premier Genesee | [Certified Nursing Assistant (CNA) Online Class with PAID TRAINING- Begins January 11th, 2027](https://nursingjobs.now/jobs/premier-genesee/certified-nursing-assistant-cna-online-class-with-paid-training-begins-january-11th-2027?utm_source=github&utm_medium=cna-training-list) | Batavia, NY | $16/hr | Dec 30 |
 | Centers Health Care | [Paid Certified Nursing Assistant (CNA) Course - Mineville, NY](https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-course-mineville-ny?utm_source=github&utm_medium=cna-training-list) | Mineville, NY |  | Dec 29 |
 | Finger Lakes Health | [CNA Trainee](https://nursingjobs.now/jobs/finger-lakes-health/cna-trainee?utm_source=github&utm_medium=cna-training-list) | Waterloo, NY and 1 more |  | Dec 24 |
 | St. Ann's Community | [Paid CNA training program](https://nursingjobs.now/jobs/st-anns-community/paid-cna-training-program?utm_source=github&utm_medium=cna-training-list) | Rochester, NY |  | Dec 22 |
@@ -20,7 +21,6 @@ description: "33 open jobs in New York that hire you and train you as a nursing 
 | Riverside Center for Rehabilitation and Nursing | [Resident Assistant to CNA Free Paid Training](https://nursingjobs.now/jobs/riverside-center-for-rehabilitation-and-nursing/resident-assistant-to-cna-free-paid-training?utm_source=github&utm_medium=cna-training-list) | Castleton-on-Hudson, NY | $16/hr | Dec 14 |
 | Cooperstown Center | [Paid CNA Course (Certified Nursing Assistant)](https://nursingjobs.now/jobs/cooperstown-center/paid-cna-course-certified-nursing-assistant?utm_source=github&utm_medium=cna-training-list) | Cooperstown, NY | $16/hr | Dec 11 |
 | Van Duyn Center for Rehabilitation and Nursing | [CNA Training class](https://nursingjobs.now/jobs/van-duyn-center-for-rehabilitation-and-nursing/cna-training-class?utm_source=github&utm_medium=cna-training-list) | Syracuse, NY | $16/hr | Dec 10 |
-| Cortland Park Rehabilitation and Nursing Center | [CNA Trainee](https://nursingjobs.now/jobs/cortland-park-rehabilitation-and-nursing-center/cna-trainee?utm_source=github&utm_medium=cna-training-list) | Cortland, NY | $16/hr | Dec 9 |
 | Corning Center | [Paid CNA Training Course](https://nursingjobs.now/jobs/corning-center/paid-cna-training-course?utm_source=github&utm_medium=cna-training-list) | Corning, NY | $16.36/hr | Dec 6 |
 | The Wesley Community | [Certified Nursing Assistant Training Class](https://nursingjobs.now/jobs/the-wesley-community/certified-nursing-assistant-training-class?utm_source=github&utm_medium=cna-training-list) | Saratoga Springs, NY | $16/hr | Nov 20 |
 | Centers Health Care | [Paid Certified Nursing Assistant (CNA) Course - Elizabethtown, NY](https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-course-elizabethtown-ny?utm_source=github&utm_medium=cna-training-list) | Elizabethtown, NY |  | Dec 22 |
@@ -43,7 +43,6 @@ description: "33 open jobs in New York that hire you and train you as a nursing 
 | Centers Health Care | [Steuben Center Paid CNA Class - Bath, NY](https://nursingjobs.now/jobs/centers-health-care/steuben-center-paid-cna-class-bath-ny?utm_source=github&utm_medium=cna-training-list) | Bath, NY | $16/hr | Dec 18 |
 | Centers Health Care | [Paid CNA Course (Certified Nursing Assistant) - Cooperstown, NY](https://nursingjobs.now/jobs/centers-health-care/paid-cna-course-certified-nursing-assistant-cooperstown-ny?utm_source=github&utm_medium=cna-training-list) | Cooperstown, NY |  | Dec 18 |
 | Centers Health Care | [Paid CNA Course (Certified Nursing Assistant) - Argyle, NY](https://nursingjobs.now/jobs/centers-health-care/paid-cna-course-certified-nursing-assistant-argyle-ny?utm_source=github&utm_medium=cna-training-list) | Argyle, NY |  | Dec 18 |
-| Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Vestal, NY](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-vestal-ny?utm_source=github&utm_medium=cna-training-list) | Vestal, NY | $15.00-$24.00/hr | Nov 16 |
 
 ## What the class may cost you
 

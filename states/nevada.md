@@ -7,7 +7,7 @@ description: "3 open jobs in Nevada that hire you and train you as a nursing ass
 
 ## Jobs that train you in Nevada
 
-**3 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**3 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

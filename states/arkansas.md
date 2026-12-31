@@ -7,7 +7,7 @@ description: "How to become a CNA in Arkansas: the state's training hours, exam,
 
 ## Jobs that train you in Arkansas
 
-No open job in Arkansas says so in its title today (read Dec 30, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Arkansas](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/arkansas.md).
+No open job in Arkansas says so in its title today (read Dec 31, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Arkansas](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/arkansas.md).
 
 ## What the class may cost you
 

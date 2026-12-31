@@ -7,7 +7,7 @@ description: "How to become a CNA in Connecticut: the state's training hours, ex
 
 ## Jobs that train you in Connecticut
 
-No open job in Connecticut says so in its title today (read Dec 30, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Connecticut](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/connecticut.md).
+No open job in Connecticut says so in its title today (read Dec 31, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Connecticut](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/connecticut.md).
 
 ## What the class may cost you
 

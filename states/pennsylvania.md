@@ -1,18 +1,19 @@
 ---
 title: "Paid CNA Training in Pennsylvania (2027)"
-description: "21 open jobs in Pennsylvania that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "23 open jobs in Pennsylvania that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Pennsylvania (2027)
 
 ## Jobs that train you in Pennsylvania
 
-**21 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**23 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Pittsburgh, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-pittsburgh-pa?utm_source=github&utm_medium=cna-training-list) | Pittsburgh, PA |  | Dec 29 |
-| LifePoint Health | [Nurse Aide Apprentice](https://nursingjobs.now/jobs/lifepoint-health/nurse-aide-apprentice?utm_source=github&utm_medium=cna-training-list) | Langhorne, PA |  | Dec 29 |
+| Main Line Health | [Patient Care Technician Apprenticeship - Malvern, PA](https://nursingjobs.now/jobs/main-line-health/patient-care-technician-apprenticeship-malvern-pa?utm_source=github&utm_medium=cna-training-list) | Malvern, PA |  | Dec 30 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Clairton, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-clairton-pa?utm_source=github&utm_medium=cna-training-list) | Clairton, PA |  | Dec 30 |
+| LifePoint Health | [Nurse Aide Apprentice](https://nursingjobs.now/jobs/lifepoint-health/nurse-aide-apprentice?utm_source=github&utm_medium=cna-training-list) | Langhorne, PA |  | Dec 30 |
 | Concordia Lutheran Ministries | [January CNA Class - Train for Free!](https://nursingjobs.now/jobs/concordia-lutheran-ministries/january-cna-class-train-for-free?utm_source=github&utm_medium=cna-training-list) | Baden, PA | $17.50/hr | Dec 28 |
 | UPMC | [CNA Trainee - Muncy Place, Skilled Nursing](https://nursingjobs.now/jobs/upmc/cna-trainee-muncy-place-skilled-nursing?utm_source=github&utm_medium=cna-training-list) | Muncy, PA | $20-$30.17/hr | Dec 20 |
 | Saber Health Group | [Nurse Aide Training Program](https://nursingjobs.now/jobs/saber-health-group/nurse-aide-training-program?utm_source=github&utm_medium=cna-training-list) | Ambler, PA and 6 more |  | Dec 18 |
@@ -21,11 +22,12 @@ description: "21 open jobs in Pennsylvania that hire you and train you as a nurs
 | Penn State Health | [Patient Care Assistant Trainee Teamsters - Contingency Staff](https://nursingjobs.now/jobs/penn-state-health/patient-care-assistant-trainee-teamsters-contingency-staff?utm_source=github&utm_medium=cna-training-list) | Hershey, PA |  | Dec 17 |
 | LakeHouse Senior Living | [Med Tech Midnight shift- WILL TRAIN - Latrobe, PA](https://nursingjobs.now/jobs/lakehouse-senior-living/med-tech-midnight-shift-will-train-latrobe-pa?utm_source=github&utm_medium=cna-training-list) | Latrobe, PA | $17-$19/hr | Dec 16 |
 | William Penn Care Center | [Certified Nursing Assistant Classes](https://nursingjobs.now/jobs/william-penn-care-center/certified-nursing-assistant-classes?utm_source=github&utm_medium=cna-training-list) | Jeannette, PA |  | Dec 4 |
-| Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Latrobe, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-latrobe-pa?utm_source=github&utm_medium=cna-training-list) | Latrobe, PA |  | Dec 24 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Pittsburgh, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-pittsburgh-pa?utm_source=github&utm_medium=cna-training-list) | Pittsburgh, PA |  | Dec 29 |
 | LifePoint Health | [Certified Nurses Aide Apprentice](https://nursingjobs.now/jobs/lifepoint-health/certified-nurses-aide-apprentice?utm_source=github&utm_medium=cna-training-list) | Langhorne, PA |  | Nov 16 |
 | Concordia Lutheran Ministries | [Certified Nursing Assistant ( CNA ) - Train for Free](https://nursingjobs.now/jobs/concordia-lutheran-ministries/certified-nursing-assistant-cna-train-for-free?utm_source=github&utm_medium=cna-training-list) | Cabot, PA | $17.50/hr | Dec 15 |
 | UPMC | [CNA Trainee, LYCO CTC Co-op](https://nursingjobs.now/jobs/upmc/cna-trainee-lyco-ctc-co-op?utm_source=github&utm_medium=cna-training-list) | Muncy, PA | $20-$30.17/hr | Dec 9 |
 | Penn State Health | [Trainee PCA - 5 Acute Care Surgical Specialties](https://nursingjobs.now/jobs/penn-state-health/trainee-pca-5-acute-care-surgical-specialties?utm_source=github&utm_medium=cna-training-list) | Hershey, PA |  | Nov 24 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Latrobe, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-latrobe-pa?utm_source=github&utm_medium=cna-training-list) | Latrobe, PA |  | Dec 24 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Schnecksville, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-schnecksville-pa?utm_source=github&utm_medium=cna-training-list) | Schnecksville, PA |  | Dec 11 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Uniontown, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-uniontown-pa?utm_source=github&utm_medium=cna-training-list) | Uniontown, PA |  | Dec 10 |
 | Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Stroudsburg, PA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-stroudsburg-pa?utm_source=github&utm_medium=cna-training-list) | Stroudsburg, PA |  | Dec 1 |

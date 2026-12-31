@@ -7,12 +7,12 @@ description: "7 open jobs in South Dakota that hire you and train you as a nursi
 
 ## Jobs that train you in South Dakota
 
-**7 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**7 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| PACS Group | [Nurse Aide in Training - Rolling Hills Healthcare Belle Fourche SD](https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-rolling-hills-healthcare-belle-fourche-sd?utm_source=github&utm_medium=cna-training-list) | Belle Fourche, SD | $19.00/hr | Dec 24 |
 | Sanford Health | [Nursing Assistant Trainee - FT](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft?utm_source=github&utm_medium=cna-training-list) | Lakota, ND and 1 more |  | Dec 21 |
+| PACS Group | [Nurse Aide in Training - Rolling Hills Healthcare Belle Fourche SD](https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-rolling-hills-healthcare-belle-fourche-sd?utm_source=github&utm_medium=cna-training-list) | Belle Fourche, SD | $19.00/hr | Dec 24 |
 | Sanford Health | [Nursing Assistant CNA Trainee - FT - Days](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-cna-trainee-ft-days?utm_source=github&utm_medium=cna-training-list) | Wagner, SD |  | Dec 18 |
 | Sanford Health | [Nursing Assistant Trainee - FT - Days](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-days?utm_source=github&utm_medium=cna-training-list) | Miller, SD and 1 more | $15-$23/hr | Dec 14 |
 | Sanford Health | [Nursing Assistant Trainee - Full Time Evening](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-evening?utm_source=github&utm_medium=cna-training-list) | Canton, SD | $15.00-$25.50/hr | Dec 14 |

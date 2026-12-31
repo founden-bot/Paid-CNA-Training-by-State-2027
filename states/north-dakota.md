@@ -7,12 +7,12 @@ description: "2 open jobs in North Dakota that hire you and train you as a nursi
 
 ## Jobs that train you in North Dakota
 
-**2 open jobs, read Dec 30, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026. A student apprentice job is for people already in nursing school.
+**2 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Cassia | [Paid Nursing Assistant Training](https://nursingjobs.now/jobs/cassia/paid-nursing-assistant-training?utm_source=github&utm_medium=cna-training-list) | Bismarck, ND |  | Dec 10 |
 | Sanford Health | [Nursing Assistant Trainee - FT](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft?utm_source=github&utm_medium=cna-training-list) | Lakota, ND and 1 more |  | Dec 21 |
+| Cassia | [Paid Nursing Assistant Training](https://nursingjobs.now/jobs/cassia/paid-nursing-assistant-training?utm_source=github&utm_medium=cna-training-list) | Bismarck, ND |  | Dec 10 |
 
 ## What the class may cost you
 

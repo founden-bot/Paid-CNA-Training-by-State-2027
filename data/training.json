@@ -1,8 +1,8 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-30",
- "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.",
+ "updated": "2026-12-31",
+ "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.",
  "federal_minimum": {
   "hours": 75,
   "supervised": 16,
@@ -1341,15 +1341,37 @@
  ],
  "jobs": [
   {
-   "title": "Patient Care Technician - PCT - Training Provided - Pittsburgh, PA",
-   "employer": "Fresenius Medical Care",
-   "where": "Pittsburgh, PA",
+   "title": "BNA/CNA Training Class - January 2027",
+   "employer": "Theracare",
+   "where": "La Porte, Indiana and 5 more",
+   "states": [
+    "IN"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Patient Care Technician Apprenticeship - Malvern, PA",
+   "employer": "Main Line Health",
+   "where": "Malvern, PA",
    "states": [
     "PA"
    ],
    "pay": null,
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-pittsburgh-pa?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/main-line-health/patient-care-technician-apprenticeship-malvern-pa?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Patient Care Technician - PCT - Training Provided - Clairton, PA",
+   "employer": "Fresenius Medical Care",
+   "where": "Clairton, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-clairton-pa?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide Apprentice",
@@ -1359,8 +1381,52 @@
     "PA"
    ],
    "pay": null,
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-aide-apprentice?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "CNA Class FREE!",
+   "employer": "Complete Care at Barn Hill",
+   "where": "Newton, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$18/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/complete-care-at-barn-hill/cna-class-free?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Medical Unit 100 - Branson",
+   "employer": "CoxHealth",
+   "where": "Branson, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-medical-unit-100-branson?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Full-Time Evening Nursing Assistant in Training (NAT)",
+   "employer": "Cura Health",
+   "where": "Sauk Centre, Minnesota",
+   "states": [
+    "MN"
+   ],
+   "pay": "$19.25/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/cura-health/full-time-evening-nursing-assistant-in-training-nat?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nursing Assistant (CNA) Online Class with PAID TRAINING- Begins January 11th, 2027",
+   "employer": "Premier Genesee",
+   "where": "Batavia, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$16/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/premier-genesee/certified-nursing-assistant-cna-online-class-with-paid-training-begins-january-11th-2027?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid Certified Nursing Assistant (CNA) Course - Mineville, NY",
@@ -1406,17 +1472,6 @@
    "url": "https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "BNA/CNA Training Class - January 2027",
-   "employer": "Theracare",
-   "where": "Columbia City, Indiana and 5 more",
-   "states": [
-    "IN"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "January CNA Class - Train for Free!",
    "employer": "Concordia Lutheran Ministries",
    "where": "Baden, PA",
@@ -1426,17 +1481,6 @@
    "pay": "$17.50/hr",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/concordia-lutheran-ministries/january-cna-class-train-for-free?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Cardiac 500 W",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-cardiac-500-w?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide in Training",
@@ -1572,17 +1616,6 @@
    "url": "https://nursingjobs.now/jobs/musc-health/pct-cna-apprenticeship-program-musc-health-midlands?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Nursing Assistant Trainee - Full Time Days - Luverne LTC",
-   "employer": "Sanford Health",
-   "where": "Luverne, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$19.09/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-days-luverne-ltc?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "Medication Aide Training Program",
    "employer": "StoryPoint",
    "where": "Chattanooga, TN",
@@ -1603,6 +1636,18 @@
    "pay": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/franciscan-health/patient-care-technician-training-program?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Nursing Assistant Trainee - FT",
+   "employer": "Sanford Health",
+   "where": "Lakota, ND and 1 more",
+   "states": [
+    "ND",
+    "SD"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "CNA Trainee - Muncy Place, Skilled Nursing",
@@ -1636,17 +1681,6 @@
    "pay": null,
    "posted_on": "2026-12-19",
    "url": "https://nursingjobs.now/jobs/right-at-home-rhome-texas/caregiver-cna-hha-flexible-schedules-paid-training?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nursing Aide in Training (NAT) at Cura of Sauk Centre",
-   "employer": "Cura Health",
-   "where": "Sauk Centre, Minnesota",
-   "states": [
-    "MN"
-   ],
-   "pay": "$19.25/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/cura-health/nursing-aide-in-training-nat-at-cura-of-sauk-centre?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nursing Assistant Trainee",
@@ -2002,17 +2036,6 @@
    "url": "https://nursingjobs.now/jobs/van-duyn-center-for-rehabilitation-and-nursing/cna-training-class?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "CNA Trainee",
-   "employer": "Cortland Park Rehabilitation and Nursing Center",
-   "where": "Cortland, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$16/hr",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/cortland-park-rehabilitation-and-nursing-center/cna-trainee?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "Tuition Free CNA Academy",
    "employer": "Olympic View Post Acute",
    "where": "Port Angeles, WA",
@@ -2123,17 +2146,6 @@
    "url": "https://nursingjobs.now/jobs/corewell-health/cna-apprentice?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "CNA In Training",
-   "employer": "United Methodist Communities",
-   "where": "Ocean City, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$17–$23/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/united-methodist-communities/cna-in-training?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "Certified Nursing Assistant Classes",
    "employer": "William Penn Care Center",
    "where": "Jeannette, PA",
@@ -2143,6 +2155,17 @@
    "pay": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/william-penn-care-center/certified-nursing-assistant-classes?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "CNA In Training",
+   "employer": "United Methodist Communities",
+   "where": "Ocean City, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$17–$23/hr",
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/united-methodist-communities/cna-in-training?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Youth Apprenticeship Program, Part-Time Certified Nursing Assistant",
@@ -2187,17 +2210,6 @@
    "pay": "$17.34/hr",
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/north-country-healthcare/lna-apprentice-full-time-onsite?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "CNA Class FREE!",
-   "employer": "Complete Care at Barn Hill",
-   "where": "Newton, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$18/hr",
-   "posted_on": "2026-11-23",
-   "url": "https://nursingjobs.now/jobs/complete-care-at-barn-hill/cna-class-free?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Certified Nursing Assistant Training Class",
@@ -2255,15 +2267,15 @@
    "url": "https://nursingjobs.now/jobs/bay-bluffs-emmet-county-medical-care-facility/certified-nursing-assistant-cna-in-training?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician - PCT - Training Provided - Latrobe, PA",
+   "title": "Patient Care Technician - PCT - Training Provided - Pittsburgh, PA",
    "employer": "Fresenius Medical Care",
-   "where": "Latrobe, PA",
+   "where": "Pittsburgh, PA",
    "states": [
     "PA"
    ],
    "pay": null,
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-latrobe-pa?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-pittsburgh-pa?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Certified Nurses Aide Apprentice",
@@ -2275,6 +2287,28 @@
    "pay": null,
    "posted_on": "2026-11-16",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/certified-nurses-aide-apprentice?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Cardiac 400 W",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-cardiac-400-w?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Nurse Aide in Training - Cura of Long Prairie",
+   "employer": "Cura Health",
+   "where": "Long Prairie, Minnesota",
+   "states": [
+    "MN"
+   ],
+   "pay": "$19.25/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/cura-health/nurse-aide-in-training-cura-of-long-prairie?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid Certified Nursing Assistant (CNA) Course - Elizabethtown, NY",
@@ -2308,17 +2342,6 @@
    "pay": "$17.50/hr",
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/concordia-lutheran-ministries/certified-nursing-assistant-cna-train-for-free?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant or Nurse Assistant Trainee - 5E CCU-MICU - Day Shift",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-nurse-assistant-trainee-5e-ccu-micu-day-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide in Training - Rolling Hills Healthcare Belle Fourche SD",
@@ -2376,16 +2399,15 @@
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-assistant-apprentice-prn?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Nursing Assistant Trainee - FT",
+   "title": "Nursing Assistant CNA Trainee - FT - Days",
    "employer": "Sanford Health",
-   "where": "Lakota, ND and 1 more",
+   "where": "Wagner, SD",
    "states": [
-    "ND",
     "SD"
    ],
    "pay": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-cna-trainee-ft-days?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "CNA Trainee, LYCO CTC Co-op",
@@ -2397,17 +2419,6 @@
    "pay": "$20–$30.17/hr",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/upmc/cna-trainee-lyco-ctc-co-op?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nurse Aide in Training - Cura of Long Prairie",
-   "employer": "Cura Health",
-   "where": "Long Prairie, Minnesota",
-   "states": [
-    "MN"
-   ],
-   "pay": "$19.25/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cura-health/nurse-aide-in-training-cura-of-long-prairie?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "CNA Paid Training Class with Provided Position",
@@ -2465,26 +2476,37 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-imc-per-diem-varied?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "N.E.A.T. - Nurse Extern Advancement Training Program",
-   "employer": "Riverside Health",
-   "where": "Newport News, Virginia",
+   "title": "Patient Care Technician - PCT - Training Provided - Latrobe, PA",
+   "employer": "Fresenius Medical Care",
+   "where": "Latrobe, PA",
    "states": [
-    "VA"
+    "PA"
    ],
-   "pay": "$18.00/hr",
-   "posted_on": "2026-11-16",
-   "url": "https://nursingjobs.now/jobs/riverside-health/n-e-a-t-nurse-extern-advancement-training-program?utm_source=github&utm_medium=cna-training-list"
+   "pay": null,
+   "posted_on": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-latrobe-pa?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician - PCT - Training Provided - Warrenton, VA",
-   "employer": "Fresenius Medical Care",
-   "where": "Warrenton, VA",
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Medical Unit 100 - Branson",
+   "employer": "CoxHealth",
+   "where": "Branson, MO",
    "states": [
-    "VA"
+    "MO"
    ],
-   "pay": "$18–$30/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-warrenton-va?utm_source=github&utm_medium=cna-training-list"
+   "pay": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-medical-unit-100-branson?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Nursing Assistant Training - OPPORTUNITY",
+   "employer": "Cura Health",
+   "where": "Onamia, Minnesota",
+   "states": [
+    "MN"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/cura-health/nursing-assistant-training-opportunity?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid CNA Training Course - Corning, NY",
@@ -2496,17 +2518,6 @@
    "pay": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-cna-training-course-corning-ny?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - 3rd Floor Tower Cardiac - Night Shift",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-3rd-floor-tower-cardiac-night?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurses Aide in Training",
@@ -2553,26 +2564,15 @@
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-assistant-apprenticeship-prn?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Nursing Assistant CNA Trainee - FT - Days",
+   "title": "Nursing Assistant Trainee - FT - Days",
    "employer": "Sanford Health",
-   "where": "Wagner, SD",
+   "where": "Miller, SD and 1 more",
    "states": [
     "SD"
    ],
-   "pay": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-cna-trainee-ft-days?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nursing Assistant in Training (NAT) Positions at Cura of Sauk Centre",
-   "employer": "Cura Health",
-   "where": "Sauk Centre, Minnesota",
-   "states": [
-    "MN"
-   ],
-   "pay": "$19.25/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/cura-health/nursing-assistant-in-training-nat-positions-at-cura-of-sauk-centre?utm_source=github&utm_medium=cna-training-list"
+   "pay": "$15–$23/hr",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-days?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Part-time and PRN Certified Medication Tech II-Training Available",
@@ -2608,15 +2608,26 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-4e-per-diem-days?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician- PCT- Training Provided - New Castle, DE",
+   "title": "Patient Care Technician - PCT - Training Provided - Warrenton, VA",
    "employer": "Fresenius Medical Care",
-   "where": "New Castle, DE",
+   "where": "Warrenton, VA",
    "states": [
-    "DE"
+    "VA"
    ],
-   "pay": "$17.00–$27.00/hr",
+   "pay": "$18–$30/hr",
    "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-new-castle-de?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-warrenton-va?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Cardiac 500 W",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-cardiac-500-w?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid Certified Nursing Assistant (CNA) Class - Granville, NY",
@@ -2628,17 +2639,6 @@
    "pay": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-class-granville-ny?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Pulmonary 300 E South - Night Shift",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-pulmonary-300-e-south-night-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nursing Assistant Training",
@@ -2663,26 +2663,15 @@
    "url": "https://nursingjobs.now/jobs/aspirus/march-29th-cna-training-program?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Nursing Assistant Trainee - FT - Days",
+   "title": "Nursing Assistant Trainee - Full Time Evening",
    "employer": "Sanford Health",
-   "where": "Miller, SD and 1 more",
+   "where": "Canton, SD",
    "states": [
     "SD"
    ],
-   "pay": "$15–$23/hr",
+   "pay": "$15.00–$25.50/hr",
    "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-days?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nursing Assistant Training - OPPORTUNITY",
-   "employer": "Cura Health",
-   "where": "Onamia, Minnesota",
-   "states": [
-    "MN"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/cura-health/nursing-assistant-training-opportunity?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-evening?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide Training Program, Full Time, Days",
@@ -2707,15 +2696,26 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-austin-community-college?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician- PCT- Training Provided - Voorhees, NJ",
+   "title": "Patient Care Technician- PCT- Training Provided - New Castle, DE",
    "employer": "Fresenius Medical Care",
-   "where": "Voorhees Township, NJ",
+   "where": "New Castle, DE",
    "states": [
-    "NJ"
+    "DE"
    ],
-   "pay": "$17–$27/hr",
+   "pay": "$17.00–$27.00/hr",
    "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-voorhees-nj?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-new-castle-de?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Evening Shift - 200 Medical Surgical - Monett",
+   "employer": "CoxHealth",
+   "where": "Monett, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-evening-shift-200-medical-surgical?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid Certified Nursing Assistant (CNA) Course - Gloversville, NY",
@@ -2729,17 +2729,6 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-course-gloversville-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - 200 W",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-200-w?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "Nurse Aide In Training/Hospitality Aide $18.22 Per Hr.",
    "employer": "PACS Group",
    "where": "South Point, OH",
@@ -2749,17 +2738,6 @@
    "pay": null,
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-hospitality-aide-18-22-per-hr?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nursing Assistant Trainee - Full Time Evening",
-   "employer": "Sanford Health",
-   "where": "Canton, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$15.00–$25.50/hr",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-evening?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide Training Program, Full Time, Nights",
@@ -2784,15 +2762,26 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-galen-college?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician - PCT - Training Provided - Medford, MA",
+   "title": "Patient Care Technician- PCT- Training Provided - Voorhees, NJ",
    "employer": "Fresenius Medical Care",
-   "where": "Medford, MA",
+   "where": "Voorhees Township, NJ",
    "states": [
-    "MA"
+    "NJ"
    ],
-   "pay": "$20.00–$27.00/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-medford-ma?utm_source=github&utm_medium=cna-training-list"
+   "pay": "$17–$27/hr",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-voorhees-nj?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant or Nurse Assistant Trainee - 5E CCU-MICU - Day Shift",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-nurse-assistant-trainee-5e-ccu-micu-day-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid CNA Training Course (Certified Nursing Assistant) - New Paltz, NY",
@@ -2806,15 +2795,15 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-cna-training-course-certified-nursing-assistant-new-paltz-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - 800 West Tower",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
+   "title": "Nursing Assistant Trainee - FT Evenings",
+   "employer": "Sanford Health",
+   "where": "De Smet, SD",
    "states": [
-    "MO"
+    "SD"
    ],
-   "pay": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-800-west-tower?utm_source=github&utm_medium=cna-training-list"
+   "pay": "$17.00/hr",
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-evenings?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide Training Program, Part Time, Nights",
@@ -2828,15 +2817,26 @@
    "url": "https://nursingjobs.now/jobs/bassett-healthcare-network/nurse-aide-training-program-part-time-nights?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician - PCT - Training Provided - Beverly, MA",
+   "title": "Patient Care Technician - PCT - Training Provided - Medford, MA",
    "employer": "Fresenius Medical Care",
-   "where": "Beverly, MA",
+   "where": "Medford, MA",
    "states": [
     "MA"
    ],
    "pay": "$20.00–$27.00/hr",
    "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-beverly-ma?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-medford-ma?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - 3rd Floor Tower Cardiac - Night Shift",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-3rd-floor-tower-cardiac-night?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid Certified Nursing Assistant (CNA) Course - Amsterdam, NY",
@@ -2850,17 +2850,6 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-course-amsterdam-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - ICU Branson - Day Shift",
-   "employer": "CoxHealth",
-   "where": "Branson, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-icu-branson-day-shift?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "Nursing Assistant Trainee",
    "employer": "PACS Group",
    "where": "Grass Valley, CA",
@@ -2870,61 +2859,6 @@
    "pay": null,
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/pacs-group/nursing-assistant-trainee?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nursing Assistant Trainee - FT Evenings",
-   "employer": "Sanford Health",
-   "where": "De Smet, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$17.00/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-ft-evenings?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician-PCT- Training Provided - Newark, DE",
-   "employer": "Fresenius Medical Care",
-   "where": "Newark, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "$17.00–$27.00/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-newark-de?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Paid Certified Nursing Assistant (CNA) Class - NY",
-   "employer": "Centers Health Care",
-   "where": "NY",
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-class-ny?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Cardiac 300 West Tower South - Day Shift",
-   "employer": "CoxHealth",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-cardiac-300-west-tower-south-day?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Nurse Aide in Training- Tuition Paid by Employer!",
-   "employer": "PACS Group",
-   "where": "Placerville, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$20/hr",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-tuition-paid-by-employer?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nursing Assistant CNA Training - PT - Evenings",
@@ -2938,15 +2872,70 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-cna-training-pt-evenings?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Patient Care Technician - PCT - Training Provided - Boston, MA",
+   "title": "Patient Care Technician - PCT - Training Provided - Beverly, MA",
    "employer": "Fresenius Medical Care",
-   "where": "Boston, MA",
+   "where": "Beverly, MA",
    "states": [
     "MA"
    ],
    "pay": "$20.00–$27.00/hr",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-beverly-ma?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Pulmonary 300 E South - Night Shift",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-pulmonary-300-e-south-night-shift?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Paid Certified Nursing Assistant (CNA) Class - NY",
+   "employer": "Centers Health Care",
+   "where": "NY",
+   "states": [
+    "NY"
+   ],
+   "pay": null,
    "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-boston-ma?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-cna-class-ny?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Nurse Aide in Training- Tuition Paid by Employer!",
+   "employer": "PACS Group",
+   "where": "Placerville, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$20/hr",
+   "posted_on": "2026-11-17",
+   "url": "https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-tuition-paid-by-employer?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Patient Care Technician-PCT- Training Provided - Newark, DE",
+   "employer": "Fresenius Medical Care",
+   "where": "Newark, DE",
+   "states": [
+    "DE"
+   ],
+   "pay": "$17.00–$27.00/hr",
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-newark-de?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - 200 W",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-200-w?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Certified Nursing Assistant (CNA) Class - NY",
@@ -2960,26 +2949,26 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/certified-nursing-assistant-cna-class-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Step Down Unit Branson - Weekend Option - Day Shift",
+   "title": "Patient Care Technician - PCT - Training Provided - Boston, MA",
+   "employer": "Fresenius Medical Care",
+   "where": "Boston, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$20.00–$27.00/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-boston-ma?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - ICU Branson - Day Shift",
    "employer": "CoxHealth",
    "where": "Branson, MO",
    "states": [
     "MO"
    ],
    "pay": null,
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-step-down-unit-branson-weekend?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician - PCT Training Provided - Concord, NH",
-   "employer": "Fresenius Medical Care",
-   "where": "Concord, NH",
-   "states": [
-    "NH"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-concord-nh?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-icu-branson-day-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid Certified Nursing Assistant Course (CNA) - Granville, NY",
@@ -2993,26 +2982,26 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-certified-nursing-assistant-course-cna-granville-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Neuro Trauma ICU South - Night Shift",
+   "title": "Patient Care Technician - PCT Training Provided - Concord, NH",
+   "employer": "Fresenius Medical Care",
+   "where": "Concord, NH",
+   "states": [
+    "NH"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-concord-nh?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Cardiac 300 West Tower South - Day Shift",
    "employer": "CoxHealth",
    "where": "Springfield, MO",
    "states": [
     "MO"
    ],
    "pay": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-neuro-trauma-icu-south-night-shift?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician - PCT - Training Provided - Methuen, MA",
-   "employer": "Fresenius Medical Care",
-   "where": "Methuen, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$20.00–$27.00/hr",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-methuen-ma?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-cardiac-300-west-tower-south-day?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid CNA Course - NY",
@@ -3026,26 +3015,26 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-cna-course-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Surgical Unit - Night Shift",
+   "title": "Patient Care Technician - PCT - Training Provided - Methuen, MA",
+   "employer": "Fresenius Medical Care",
+   "where": "Methuen, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$20.00–$27.00/hr",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-methuen-ma?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Step Down Unit Branson - Weekend Option - Day Shift",
    "employer": "CoxHealth",
-   "where": "Springfield, MO",
+   "where": "Branson, MO",
    "states": [
     "MO"
    ],
    "pay": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-surgical-unit-night-shift?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician - PCT - Training Provided - Dover, DE",
-   "employer": "Fresenius Medical Care",
-   "where": "Dover, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "$15–$24/hr",
    "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-dover-de?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-step-down-unit-branson-weekend?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Steuben Center Paid CNA Class - Bath, NY",
@@ -3059,7 +3048,18 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/steuben-center-paid-cna-class-bath-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Cardiac 500 W South - Day Shift",
+   "title": "Patient Care Technician - PCT - Training Provided - Dover, DE",
+   "employer": "Fresenius Medical Care",
+   "where": "Dover, DE",
+   "states": [
+    "DE"
+   ],
+   "pay": "$15–$24/hr",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-dover-de?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Neuro Trauma ICU South - Night Shift",
    "employer": "CoxHealth",
    "where": "Springfield, MO",
    "states": [
@@ -3067,18 +3067,7 @@
    ],
    "pay": null,
    "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-cardiac-500-w-south-day-shift?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician - PCT - Training Provided - Hagerstown, MD",
-   "employer": "Fresenius Medical Care",
-   "where": "Hagerstown, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$14.00–$23.00/hr",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-hagerstown-md?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-neuro-trauma-icu-south-night-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid CNA Course (Certified Nursing Assistant) - Cooperstown, NY",
@@ -3092,26 +3081,26 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-cna-course-certified-nursing-assistant-cooperstown-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant or Trainee - Med Surg 700 E - Weekend Option - Night Shift",
+   "title": "Patient Care Technician - PCT - Training Provided - Hagerstown, MD",
+   "employer": "Fresenius Medical Care",
+   "where": "Hagerstown, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$14.00–$23.00/hr",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-hagerstown-md?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Surgical Unit - Night Shift",
    "employer": "CoxHealth",
    "where": "Springfield, MO",
    "states": [
     "MO"
    ],
    "pay": null,
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-med-surg-700-e-weekend-option-night?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician- PCT- Training Provided - Schnecksville, PA",
-   "employer": "Fresenius Medical Care",
-   "where": "Schnecksville, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": null,
    "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-schnecksville-pa?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-surgical-unit-night-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Paid CNA Course (Certified Nursing Assistant) - Argyle, NY",
@@ -3125,15 +3114,26 @@
    "url": "https://nursingjobs.now/jobs/centers-health-care/paid-cna-course-certified-nursing-assistant-argyle-ny?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant or Trainee - Medical Unit Branson - Weekend Option - Day Shift",
+   "title": "Patient Care Technician- PCT- Training Provided - Schnecksville, PA",
+   "employer": "Fresenius Medical Care",
+   "where": "Schnecksville, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-schnecksville-pa?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Cardiac 500 W South - Day Shift",
    "employer": "CoxHealth",
-   "where": "Branson, MO",
+   "where": "Springfield, MO",
    "states": [
     "MO"
    ],
    "pay": null,
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-medical-unit-branson-weekend-option?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-cardiac-500-w-south-day-shift?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Patient Care Technician - PCT - Training Provided - Portsmouth, NH",
@@ -3147,7 +3147,7 @@
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-portsmouth-nh?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - 200 E",
+   "title": "Certified Nurse Assistant, Nurse Assistant or Trainee - Med Surg 700 E - Weekend Option - Night Shift",
    "employer": "CoxHealth",
    "where": "Springfield, MO",
    "states": [
@@ -3155,7 +3155,7 @@
    ],
    "pay": null,
    "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-200-e?utm_source=github&utm_medium=cna-training-list"
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-med-surg-700-e-weekend-option-night?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Patient Care Technician - PCT - Training Provided - Uniontown, PA",
@@ -3169,6 +3169,17 @@
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-uniontown-pa?utm_source=github&utm_medium=cna-training-list"
   },
   {
+   "title": "Certified Nurse Assistant, Nurse Assistant or Trainee - Medical Unit Branson - Weekend Option - Day Shift",
+   "employer": "CoxHealth",
+   "where": "Branson, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-medical-unit-branson-weekend-option?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
    "title": "Patient Care Technician - PCT - Training Provided - Quincy, MA",
    "employer": "Fresenius Medical Care",
    "where": "Quincy, MA",
@@ -3178,6 +3189,17 @@
    "pay": "$20.00–$27.00/hr",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-quincy-ma?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - 200 E",
+   "employer": "CoxHealth",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-200-e?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Patient Care Technician - PCT - Training Provided - Pawtucket, RI",
@@ -3299,17 +3321,6 @@
    "pay": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-wind-gap-pa?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "Patient Care Technician- PCT- Training Provided - Vestal, NY",
-   "employer": "Fresenius Medical Care",
-   "where": "Vestal, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$15.00–$24.00/hr",
-   "posted_on": "2026-11-16",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-vestal-ny?utm_source=github&utm_medium=cna-training-list"
   }
  ]
 }
