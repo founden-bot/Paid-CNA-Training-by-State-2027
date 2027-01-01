@@ -7,7 +7,7 @@ description: "5 open jobs in Montana that hire you and train you as a nursing as
 
 ## Jobs that train you in Montana
 
-**5 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

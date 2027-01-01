@@ -1,20 +1,19 @@
 ---
 title: "Paid CNA Training in California (2027)"
-description: "4 open jobs in California that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "3 open jobs in California that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in California (2027)
 
 ## Jobs that train you in California
 
-**4 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
+**3 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | PACS Group | [Nurse Aide in Training](https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training?utm_source=github&utm_medium=cna-training-list) | Auburn, CA and 3 more |  | Dec 28 |
 | PACS Group | [Nursing Assistant Training](https://nursingjobs.now/jobs/pacs-group/nursing-assistant-training?utm_source=github&utm_medium=cna-training-list) | Ukiah, CA |  | Dec 16 |
 | PACS Group | [Nursing Assistant Trainee](https://nursingjobs.now/jobs/pacs-group/nursing-assistant-trainee?utm_source=github&utm_medium=cna-training-list) | Grass Valley, CA |  | Dec 1 |
-| PACS Group | [Nurse Aide in Training- Tuition Paid by Employer!](https://nursingjobs.now/jobs/pacs-group/nurse-aide-in-training-tuition-paid-by-employer?utm_source=github&utm_medium=cna-training-list) | Placerville, CA | $20/hr | Nov 17 |
 
 ## What the class may cost you
 

@@ -1,13 +1,13 @@
 ---
 title: "Paid CNA Training in Massachusetts (2027)"
-description: "9 open jobs in Massachusetts that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "8 open jobs in Massachusetts that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Massachusetts (2027)
 
 ## Jobs that train you in Massachusetts
 
-**9 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
+**8 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -17,7 +17,6 @@ description: "9 open jobs in Massachusetts that hire you and train you as a nurs
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Boston, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-boston-ma?utm_source=github&utm_medium=cna-training-list) | Boston, MA | $20.00-$27.00/hr | Dec 18 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Methuen, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-methuen-ma?utm_source=github&utm_medium=cna-training-list) | Methuen, MA | $20.00-$27.00/hr | Dec 15 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Quincy, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-quincy-ma?utm_source=github&utm_medium=cna-training-list) | Quincy, MA | $20.00-$27.00/hr | Dec 10 |
-| Fresenius Medical Care | [Patient Care Technician- PCT- Training Provided - Sutton, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-sutton-ma?utm_source=github&utm_medium=cna-training-list) | Sutton, MA |  | Dec 8 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Mashpee, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-mashpee-ma?utm_source=github&utm_medium=cna-training-list) | Mashpee, MA | $17.00-$27.00/hr | Dec 7 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Wellesley, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-wellesley-ma?utm_source=github&utm_medium=cna-training-list) | Wellesley, MA |  | Dec 7 |
 

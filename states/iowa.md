@@ -7,7 +7,7 @@ description: "How to become a CNA in Iowa: the state's training hours, exam, fee
 
 ## Jobs that train you in Iowa
 
-No open job in Iowa says so in its title today (read Dec 31, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Iowa](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/iowa.md).
+No open job in Iowa says so in its title today (read Jan 1, 2027). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Iowa](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/iowa.md).
 
 ## What the class may cost you
 

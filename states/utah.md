@@ -7,7 +7,7 @@ description: "How to become a CNA in Utah: the state's training hours, exam, fee
 
 ## Jobs that train you in Utah
 
-No open job in Utah says so in its title today (read Dec 31, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Utah](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/utah.md).
+No open job in Utah says so in its title today (read Jan 1, 2027). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Utah](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/utah.md).
 
 ## What the class may cost you
 

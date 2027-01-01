@@ -7,7 +7,7 @@ description: "How to become a CNA in Arizona: the state's training hours, exam, 
 
 ## Jobs that train you in Arizona
 
-No open job in Arizona says so in its title today (read Dec 31, 2026). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Arizona](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/arizona.md).
+No open job in Arizona says so in its title today (read Jan 1, 2027). Many nursing homes run their own class without putting it in the title: ask the ones near you, and look at the [CNA and aide jobs in Arizona](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027/blob/main/states/arizona.md).
 
 ## What the class may cost you
 

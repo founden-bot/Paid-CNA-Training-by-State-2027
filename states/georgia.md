@@ -1,18 +1,21 @@
 ---
 title: "Paid CNA Training in Georgia (2027)"
-description: "2 open jobs in Georgia that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "5 open jobs in Georgia that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Georgia (2027)
 
 ## Jobs that train you in Georgia
 
-**2 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tift Regional Health System | [Nurse Aide Trainee](https://nursingjobs.now/jobs/tift-regional-health-system/nurse-aide-trainee?utm_source=github&utm_medium=cna-training-list) | Adel, GA |  | Dec 30 |
 | PruittHealth | [CNA In Training HCC](https://nursingjobs.now/jobs/pruitthealth/cna-in-training-hcc?utm_source=github&utm_medium=cna-training-list) | Blue Ridge, GA |  | Dec 28 |
+| Caring Hands United | [Part Time PCA / CNA / Caregiver - We Will Train You! Lawrenceville - Sunday Shift](https://nursingjobs.now/jobs/caring-hands-united/part-time-pca-cna-caregiver-we-will-train-you-lawrenceville-sunday-shift?utm_source=github&utm_medium=cna-training-list) | Lawrenceville, GA |  | Nov 24 |
 | PruittHealth | [Certified Nursing Assistant In Training](https://nursingjobs.now/jobs/pruitthealth/certified-nursing-assistant-in-training?utm_source=github&utm_medium=cna-training-list) | Jasper, GA and 3 more |  | Dec 18 |
+| Caring Hands United | [Part Time PCA / CNA / Caregiver - We Will Train You! Norcross - Weekend Shifts](https://nursingjobs.now/jobs/caring-hands-united/part-time-pca-cna-caregiver-we-will-train-you-norcross-weekend-shifts?utm_source=github&utm_medium=cna-training-list) | Norcross, GA |  | Nov 24 |
 
 ## What the class may cost you
 

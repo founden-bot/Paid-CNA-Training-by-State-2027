@@ -1,24 +1,23 @@
 ---
 title: "Paid CNA Training in Missouri (2027)"
-description: "24 open jobs in Missouri that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "23 open jobs in Missouri that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Missouri (2027)
 
 ## Jobs that train you in Missouri
 
-**24 open jobs, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
+**23 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Medical Unit 100 - Branson](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-medical-unit-100-branson?utm_source=github&utm_medium=cna-training-list) | Branson, MO |  | Dec 30 |
+| CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Cardiac 400 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-cardiac-400-w?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 30 |
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
 | Outfield Healthcare Partners | [Nurse Aide in Training (Earn Your CNA)](https://nursingjobs.now/jobs/outfield-healthcare-partners/nurse-aide-in-training-earn-your-cna?utm_source=github&utm_medium=cna-training-list) | Fenton, MO |  | Dec 26 |
 | Washington University in St. Louis | [Patient Care Associate (Trainee) - Orthopedic Surgery](https://nursingjobs.now/jobs/washington-university-in-st-louis/patient-care-associate-trainee-orthopedic-surgery?utm_source=github&utm_medium=cna-training-list) | Chesterfield, MO | $15.25-$21.33/hr | Dec 23 |
 | Crown Care Center | [CNA / NA Classes](https://nursingjobs.now/jobs/crown-care-center/cna-na-classes?utm_source=github&utm_medium=cna-training-list) | Harrisonville, MO | $15-$16/hr | Dec 10 |
 | Citizens Memorial | [Student Nurse Apprentice](https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=cna-training-list) | Bolivar, MO |  | Dec 4 |
 | The Delmar Gardens Family | [Nurse Aide Trainee (NAT) - Fenton](https://nursingjobs.now/jobs/the-delmar-gardens-family/nurse-aide-trainee-nat-fenton?utm_source=github&utm_medium=cna-training-list) | Fenton, MO |  | Nov 17 |
-| CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Cardiac 400 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-cardiac-400-w?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 30 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Medical Unit 100 - Branson](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-medical-unit-100-branson?utm_source=github&utm_medium=cna-training-list) | Branson, MO |  | Dec 30 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Cardiac 500 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-cardiac-500-w?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 28 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Evening Shift - 200 Medical Surgical - Monett](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-evening-shift-200-medical-surgical?utm_source=github&utm_medium=cna-training-list) | Monett, MO |  | Dec 28 |

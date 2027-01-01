@@ -1,16 +1,17 @@
 ---
 title: "Paid CNA Training in Hawaii (2027)"
-description: "1 open job in Hawaii that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "2 open jobs in Hawaii that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Hawaii (2027)
 
 ## Jobs that train you in Hawaii
 
-**1 open job, read Dec 31, 2026.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026. A student apprentice job is for people already in nursing school.
+**2 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Unit Associate / Nursing Assistant / Monitor Technician Academy, PT No Benefits, Nights](https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-pt-no-benefits-nights?utm_source=github&utm_medium=cna-training-list) | Kailua, HI | $23.37-$30.49/hr | Dec 31 |
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
 
 ## What the class may cost you
