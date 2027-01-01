@@ -11,7 +11,7 @@ No open job in Arizona says so in its title today (read Dec 31, 2026). Many nurs
 
 ## What the class may cost you
 
-**A nursing home certified for Medicare or Medicaid may not charge you for the class or its books if you work there, or hold its job offer, on the day the class starts. If you paid for a class yourself and a nursing home hires you within 12 months of finishing it, the state has to pay your costs back in parts while you work.** That is federal law: [42 CFR 483.152(c)](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-483/subpart-D/section-483.152). It does not cover hospitals or home care, so ask those before you sign.
+**A nursing home certified for Medicare or Medicaid may not charge you for the class or its books if you work there, or hold its job offer, on the day the class starts. If you paid for a class yourself and a nursing home hires you within 12 months of finishing it, the state has to pay your costs back in parts while you work.** The federal rule (42 CFR 483.152(c)) does not cover hospitals or home care, so ask those before you sign.
 
 ## CNA rules in Arizona
 

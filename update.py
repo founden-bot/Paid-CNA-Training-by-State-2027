@@ -91,7 +91,7 @@ def main():
     note = f"\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on {read}."
     if not floor.get("noCharge"):
         sys.exit("the rule on charges is missing: keeping the last list")
-    free = f"**{floor['noCharge']}** That is federal law: [{floor['citation']}]({floor['url']}). It does not cover hospitals or home care, so ask those before you sign."
+    free = f"**{floor['noCharge']}** The federal rule ({text(floor['citation'])}) does not cover hospitals or home care, so ask those before you sign."
 
     def rows(some):
         out = ["| Employer | Job | Where | Pay in the posting | Posted on |", "|---|---|---|---|---|"]
