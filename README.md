@@ -2,13 +2,13 @@
 
 Jobs that hire you first and train you as a certified nursing assistant (CNA) or patient care technician while you are paid, and what each state asks for: training hours, exam, fee and pay.
 
-**173 open jobs at 85 employers in 36 states say in their title that they train you. Updated Jan 1, 2027.**
+**173 open jobs at 84 employers in 36 states say in their title that they train you. Updated Jan 2, 2027.**
 
 **A nursing home certified for Medicare or Medicaid may not charge you for the class or its books if you work there, or hold its job offer, on the day the class starts. If you paid for a class yourself and a nursing home hires you within 12 months of finishing it, the state has to pay your costs back in parts while you work.** The federal rule (42 CFR 483.152(c)) does not cover hospitals or home care, so ask those before you sign.
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=cna-training-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
-> "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+> "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 Jump to: [by state](#by-state), [jobs that train you](#jobs-that-train-you), [how to get a class paid](#how-to-get-a-class-paid), [free practice](#free-practice)
 
@@ -19,7 +19,7 @@ Pay is what a nursing assistant earns in the middle, an hour (US Bureau of Labor
 | State | Jobs that train you | Training hours | Exam given by | Exam fee | CNA pay an hour |
 |---|---|---|---|---|---|
 | [Alabama](states/alabama.md) | 1 | 75 (federal minimum) | Credentia | $55 written or oral, $80 skills | $16.41 |
-| [Alaska](states/alaska.md) | 2 | 140 | Credentia | $30 written or oral, $30 skills | $22.29 |
+| [Alaska](states/alaska.md) | 1 | 140 | Credentia | $30 written or oral, $30 skills | $22.29 |
 | [Arizona](states/arizona.md) |  | 120 | Headmaster (D&S Diversified) |  | $21.53 |
 | [Arkansas](states/arkansas.md) |  | 90 | Headmaster (D&S Diversified) |  | $16.55 |
 | [California](states/california.md) | 3 | 160 | Credentia | $120 written and skills ($135 oral and skills); retakes $40 written, $55 oral, $80 skills | $22.90 |
@@ -32,7 +32,7 @@ Pay is what a nursing assistant earns in the middle, an hour (US Bureau of Labor
 | [Hawaii](states/hawaii.md) | 2 | 75 (federal minimum) | Prometric |  | $21.80 |
 | [Idaho](states/idaho.md) | 1 | 120 | Prometric |  | $18.58 |
 | [Illinois](states/illinois.md) |  | 120 | Southern Illinois University at Carbondale (SIU-C) | $85 initial exam, $85 retake | $22.10 |
-| [Indiana](states/indiana.md) | 6 | 105 | Ivy Tech Community College (for IDOH) | $100 written and skills; $90 one-section retake | $18.43 |
+| [Indiana](states/indiana.md) | 7 | 105 | Ivy Tech Community College (for IDOH) | $100 written and skills; $90 one-section retake | $18.43 |
 | [Iowa](states/iowa.md) |  | 75 | Headmaster (D&S Diversified) or Credentia | $50 or $70 for the written test online, by company | $18.92 |
 | [Kansas](states/kansas.md) | 1 | 90 |  | $20 each time you apply | $18.27 |
 | [Kentucky](states/kentucky.md) |  | 75 | Kentucky's community colleges (KCTCS) |  | $18.45 |
@@ -41,9 +41,9 @@ Pay is what a nursing assistant earns in the middle, an hour (US Bureau of Labor
 | [Maryland](states/maryland.md) | 1 | 100 | Credentia or Headmaster (D&S Diversified) |  | $20.79 |
 | [Massachusetts](states/massachusetts.md) | 8 | 75 | Headmaster (D&S Diversified) | $100 for both parts, $30 written only | $22.44 |
 | [Michigan](states/michigan.md) | 2 | 75 | Headmaster (D&S Diversified) | $175 for both parts, first try | $19.03 |
-| [Minnesota](states/minnesota.md) | 4 | 75 | Headmaster (D&S Diversified) |  | $22.44 |
+| [Minnesota](states/minnesota.md) | 5 | 75 | Headmaster (D&S Diversified) |  | $22.44 |
 | [Mississippi](states/mississippi.md) |  | 75 (federal minimum) | Headmaster (D&S Diversified) | $35 written, $100 skills | $15.15 |
-| [Missouri](states/missouri.md) | 23 | 175 | Headmaster (D&S Diversified) | $32 written, $103 skills | $18.11 |
+| [Missouri](states/missouri.md) | 22 | 175 | Headmaster (D&S Diversified) | $32 written, $103 skills | $18.11 |
 | [Montana](states/montana.md) | 5 | 75 (federal minimum) | Headmaster (D&S Diversified) | $20 written, $77 skills | $19.67 |
 | [Nebraska](states/nebraska.md) |  | 75 |  |  | $19.23 |
 | [Nevada](states/nevada.md) | 3 | 75 | Headmaster (D&S Diversified) | $75 written, $90 skills | $21.87 |
@@ -86,7 +86,6 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Central Peninsula Hospital | [Certified Nursing Assistant (CNA) Apprentice](https://nursingjobs.now/jobs/central-peninsula-hospital/certified-nursing-assistant-cna-apprentice?utm_source=github&utm_medium=cna-training-list) | Soldotna, AK |  | Dec 14 |
 | Providence | [CNA Student Training Program - Seward](https://nursingjobs.now/jobs/providence/cna-student-training-program-seward?utm_source=github&utm_medium=cna-training-list) | Seward, AK | $18-$26.84/hr | Dec 4 |
 
 ### California
@@ -101,7 +100,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | CommonSpirit Health | [Patient Care Tech Apprenticeship](https://nursingjobs.now/jobs/commonspirit-health/patient-care-tech-apprenticeship?utm_source=github&utm_medium=cna-training-list) | Lakewood, CO | $18-$27.52/hr | Dec 7 |
 
 ### Delaware
@@ -116,7 +115,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 
 ### Georgia
 
@@ -133,24 +132,25 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Adventist Health | [Unit Associate / Nursing Assistant / Monitor Technician Academy, PT No Benefits, Nights](https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-pt-no-benefits-nights?utm_source=github&utm_medium=cna-training-list) | Kailua, HI | $23.37-$30.49/hr | Dec 31 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 
 ### Idaho
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 
 ### Indiana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Theracare | [BNA/CNA Training Class - January 2027](https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list) | La Porte, Indiana and 5 more |  | Dec 30 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Theracare | [BNA/CNA Training Class - February 2027](https://nursingjobs.now/jobs/theracare/bna-cna-training-class-february-2027?utm_source=github&utm_medium=cna-training-list) | Warsaw, Indiana |  | Dec 31 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Franciscan Health | [Patient Care Technician Training Program](https://nursingjobs.now/jobs/franciscan-health/patient-care-technician-training-program?utm_source=github&utm_medium=cna-training-list) | Lafayette, IN |  | Dec 21 |
 | Powers Health | [Nursing Assistant Trainee](https://nursingjobs.now/jobs/powers-health/nursing-assistant-trainee?utm_source=github&utm_medium=cna-training-list) | Munster, IN and 1 more | $8.25-$12/hr | Dec 18 |
 | CommuniCare Health Services | [Nurse Aide in Training, CNA Classes On Us](https://nursingjobs.now/jobs/communicare-health-services/nurse-aide-in-training-cna-classes-on-us?utm_source=github&utm_medium=cna-training-list) | Ronceverte, WV and 18 more |  | Dec 17 |
 | Magnolia Health Systems | [Certified Nursing Assistant Training](https://nursingjobs.now/jobs/magnolia-health-systems/certified-nursing-assistant-training?utm_source=github&utm_medium=cna-training-list) | Columbus, IN and 4 more |  | Dec 15 |
+| Theracare | [BNA/CNA Training Class - January 2027](https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list) | La Porte, Indiana and 5 more |  | Dec 30 |
 
 ### Kansas
 
@@ -168,7 +168,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Medford, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-medford-ma?utm_source=github&utm_medium=cna-training-list) | Medford, MA | $20.00-$27.00/hr | Dec 22 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Beverly, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-beverly-ma?utm_source=github&utm_medium=cna-training-list) | Beverly, MA | $20.00-$27.00/hr | Dec 22 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Boston, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-boston-ma?utm_source=github&utm_medium=cna-training-list) | Boston, MA | $20.00-$27.00/hr | Dec 18 |
@@ -188,6 +188,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mayo Clinic | [Patient Care Assistant - Part-Time - Paid Training Provided - PCA](https://nursingjobs.now/jobs/mayo-clinic/patient-care-assistant-part-time-paid-training-provided-pca?utm_source=github&utm_medium=cna-training-list) | Rochester, MN | $21.96-$29.02/hr | Jan 1 |
 | Cura Health | [Nurse Aide in Training - PAID TRAINING - No experience necessary](https://nursingjobs.now/jobs/cura-health/nurse-aide-in-training-paid-training-no-experience-necessary?utm_source=github&utm_medium=cna-training-list) | Long Prairie, Minnesota | $19.25/hr | Dec 31 |
 | Allina Health | [Nursing Assistant Academy](https://nursingjobs.now/jobs/allina-health/nursing-assistant-academy?utm_source=github&utm_medium=cna-training-list) | Minneapolis, MN | $20.00/hr | Dec 28 |
 | Cura Health | [Full-Time Evening Nursing Assistant in Training (NAT)](https://nursingjobs.now/jobs/cura-health/full-time-evening-nursing-assistant-in-training-nat?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 30 |
@@ -198,12 +199,11 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Cardiac 400 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-cardiac-400-w?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 30 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Outfield Healthcare Partners | [Nurse Aide in Training (Earn Your CNA)](https://nursingjobs.now/jobs/outfield-healthcare-partners/nurse-aide-in-training-earn-your-cna?utm_source=github&utm_medium=cna-training-list) | Fenton, MO |  | Dec 26 |
 | Washington University in St. Louis | [Patient Care Associate (Trainee) - Orthopedic Surgery](https://nursingjobs.now/jobs/washington-university-in-st-louis/patient-care-associate-trainee-orthopedic-surgery?utm_source=github&utm_medium=cna-training-list) | Chesterfield, MO | $15.25-$21.33/hr | Dec 23 |
 | Crown Care Center | [CNA / NA Classes](https://nursingjobs.now/jobs/crown-care-center/cna-na-classes?utm_source=github&utm_medium=cna-training-list) | Harrisonville, MO | $15-$16/hr | Dec 10 |
 | Citizens Memorial | [Student Nurse Apprentice](https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=cna-training-list) | Bolivar, MO |  | Dec 4 |
-| The Delmar Gardens Family | [Nurse Aide Trainee (NAT) - Fenton](https://nursingjobs.now/jobs/the-delmar-gardens-family/nurse-aide-trainee-nat-fenton?utm_source=github&utm_medium=cna-training-list) | Fenton, MO |  | Nov 17 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Medical Unit 100 - Branson](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-medical-unit-100-branson?utm_source=github&utm_medium=cna-training-list) | Branson, MO |  | Dec 30 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Cardiac 500 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-cardiac-500-w?utm_source=github&utm_medium=cna-training-list) | Springfield, MO |  | Dec 28 |
 | CoxHealth | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Evening Shift - 200 Medical Surgical - Monett](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-evening-shift-200-medical-surgical?utm_source=github&utm_medium=cna-training-list) | Monett, MO |  | Dec 28 |
@@ -313,7 +313,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Marquis Companies | [Nursing Assistant Class](https://nursingjobs.now/jobs/marquis-companies/nursing-assistant-class?utm_source=github&utm_medium=cna-training-list) | Portland, OR and 1 more |  | Dec 16 |
 | Marquis Companies | [Nursing Assistant Class - Dare 2 Care](https://nursingjobs.now/jobs/marquis-companies/nursing-assistant-class-dare-2-care?utm_source=github&utm_medium=cna-training-list) | Springfield, OR |  | Dec 7 |
 
@@ -373,7 +373,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | StoryPoint | [Medication Aide Training Program](https://nursingjobs.now/jobs/storypoint/medication-aide-training-program?utm_source=github&utm_medium=cna-training-list) | Chattanooga, TN | $22-$25/hr | Dec 21 |
 | The Waters of Bristol | [Paid CNA Training Class](https://nursingjobs.now/jobs/the-waters-of-bristol/paid-cna-training-class?utm_source=github&utm_medium=cna-training-list) | Blountville, TN | $14/hr | Dec 18 |
 | Signature HealthCARE | [CNA Class](https://nursingjobs.now/jobs/signature-healthcare-snf/cna-class?utm_source=github&utm_medium=cna-training-list) | Mountain City, TN and 1 more |  | Dec 10 |
@@ -412,7 +412,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Olympic View Post Acute | [Tuition Free CNA Academy](https://nursingjobs.now/jobs/olympic-view-post-acute/tuition-free-cna-academy?utm_source=github&utm_medium=cna-training-list) | Port Angeles, WA | $23/hr | Dec 9 |
 | Caldera Care (Spokane, WA) | [CNA/NAC Training Program](https://nursingjobs.now/jobs/caldera-care-spokane-wa/cna-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane, WA | $20/hr | Dec 1 |
 | Caldera Care | [Nursing Assistant Certified (NAC) Training Program](https://nursingjobs.now/jobs/caldera-care/nursing-assistant-certified-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane Valley, WA | $18-$24/hr | Dec 1 |
@@ -440,7 +440,7 @@ The words that say so are in each job's title: trainee, in training, apprentice,
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 
 ## How to get a class paid
 

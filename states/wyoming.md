@@ -7,11 +7,11 @@ description: "1 open job in Wyoming that hire you and train you as a nursing ass
 
 ## Jobs that train you in Wyoming
 
-**1 open job, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**1 open job, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 
 ## What the class may cost you
 

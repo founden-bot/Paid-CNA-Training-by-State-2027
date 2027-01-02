@@ -7,11 +7,11 @@ description: "5 open jobs in Washington that hire you and train you as a nursing
 
 ## Jobs that train you in Washington
 
-**5 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Olympic View Post Acute | [Tuition Free CNA Academy](https://nursingjobs.now/jobs/olympic-view-post-acute/tuition-free-cna-academy?utm_source=github&utm_medium=cna-training-list) | Port Angeles, WA | $23/hr | Dec 9 |
 | Caldera Care (Spokane, WA) | [CNA/NAC Training Program](https://nursingjobs.now/jobs/caldera-care-spokane-wa/cna-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane, WA | $20/hr | Dec 1 |
 | Caldera Care | [Nursing Assistant Certified (NAC) Training Program](https://nursingjobs.now/jobs/caldera-care/nursing-assistant-certified-nac-training-program?utm_source=github&utm_medium=cna-training-list) | Spokane Valley, WA | $18-$24/hr | Dec 1 |

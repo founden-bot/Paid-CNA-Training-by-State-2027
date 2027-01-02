@@ -7,11 +7,11 @@ description: "2 open jobs in Colorado that hire you and train you as a nursing a
 
 ## Jobs that train you in Colorado
 
-**2 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**2 open jobs, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | CommonSpirit Health | [Patient Care Tech Apprenticeship](https://nursingjobs.now/jobs/commonspirit-health/patient-care-tech-apprenticeship?utm_source=github&utm_medium=cna-training-list) | Lakewood, CO | $18-$27.52/hr | Dec 7 |
 
 ## What the class may cost you

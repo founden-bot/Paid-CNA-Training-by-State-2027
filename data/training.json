@@ -1,8 +1,8 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
- "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.",
+ "updated": "2027-01-02",
+ "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.",
  "federal_minimum": {
   "hours": 75,
   "supervised": 16,
@@ -1341,6 +1341,17 @@
  ],
  "jobs": [
   {
+   "title": "Patient Care Assistant - Part-Time - Paid Training Provided - PCA",
+   "employer": "Mayo Clinic",
+   "where": "Rochester, MN",
+   "states": [
+    "MN"
+   ],
+   "pay": "$21.96–$29.02/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/patient-care-assistant-part-time-paid-training-provided-pca?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
    "title": "Unit Associate / Nursing Assistant / Monitor Technician Academy, PT No Benefits, Nights",
    "employer": "Adventist Health",
    "where": "Kailua, HI",
@@ -1350,6 +1361,17 @@
    "pay": "$23.37–$30.49/hr",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-pt-no-benefits-nights?utm_source=github&utm_medium=cna-training-list"
+  },
+  {
+   "title": "BNA/CNA Training Class - February 2027",
+   "employer": "Theracare",
+   "where": "Warsaw, Indiana",
+   "states": [
+    "IN"
+   ],
+   "pay": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/theracare/bna-cna-training-class-february-2027?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Nurse Aide in Training - PAID TRAINING - No experience necessary",
@@ -1372,17 +1394,6 @@
    "pay": null,
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/saber-health-group/nurse-aide-training-program?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
-   "title": "BNA/CNA Training Class - January 2027",
-   "employer": "Theracare",
-   "where": "La Porte, Indiana and 5 more",
-   "states": [
-    "IN"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Patient Care Technician Apprenticeship - Malvern, PA",
@@ -1486,7 +1497,7 @@
   {
    "title": "Nurse Aide in Training - Non-Certified",
    "employer": "Life Care Centers of America",
-   "where": "Humansville, MO and 19 more",
+   "where": "Humansville, MO and 18 more",
    "states": [
     "MO",
     "HI",
@@ -1915,17 +1926,6 @@
    "url": "https://nursingjobs.now/jobs/magnolia-health-systems/certified-nursing-assistant-training?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Certified Nursing Assistant (CNA) Apprentice",
-   "employer": "Central Peninsula Hospital",
-   "where": "Soldotna, AK",
-   "states": [
-    "AK"
-   ],
-   "pay": null,
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/central-peninsula-hospital/certified-nursing-assistant-cna-apprentice?utm_source=github&utm_medium=cna-training-list"
-  },
-  {
    "title": "Resident Assistant to CNA Free Paid Training",
    "employer": "Riverside Center for Rehabilitation and Nursing",
    "where": "Castleton-on-Hudson, NY",
@@ -2278,15 +2278,15 @@
    "url": "https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-hca-trainee?utm_source=github&utm_medium=cna-training-list"
   },
   {
-   "title": "Nurse Aide Trainee (NAT) - Fenton",
-   "employer": "The Delmar Gardens Family",
-   "where": "Fenton, MO",
+   "title": "BNA/CNA Training Class - January 2027",
+   "employer": "Theracare",
+   "where": "La Porte, Indiana and 5 more",
    "states": [
-    "MO"
+    "IN"
    ],
    "pay": null,
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/the-delmar-gardens-family/nurse-aide-trainee-nat-fenton?utm_source=github&utm_medium=cna-training-list"
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/theracare/bna-cna-training-class-january-2027?utm_source=github&utm_medium=cna-training-list"
   },
   {
    "title": "Full-Time Evening Nursing Assistant in Training (NAT)",

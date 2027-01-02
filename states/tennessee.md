@@ -7,11 +7,11 @@ description: "4 open jobs in Tennessee that hire you and train you as a nursing 
 
 ## Jobs that train you in Tennessee
 
-**4 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**4 open jobs, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | StoryPoint | [Medication Aide Training Program](https://nursingjobs.now/jobs/storypoint/medication-aide-training-program?utm_source=github&utm_medium=cna-training-list) | Chattanooga, TN | $22-$25/hr | Dec 21 |
 | The Waters of Bristol | [Paid CNA Training Class](https://nursingjobs.now/jobs/the-waters-of-bristol/paid-cna-training-class?utm_source=github&utm_medium=cna-training-list) | Blountville, TN | $14/hr | Dec 18 |
 | Signature HealthCARE | [CNA Class](https://nursingjobs.now/jobs/signature-healthcare-snf/cna-class?utm_source=github&utm_medium=cna-training-list) | Mountain City, TN and 1 more |  | Dec 10 |

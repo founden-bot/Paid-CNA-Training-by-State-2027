@@ -1,17 +1,16 @@
 ---
 title: "Paid CNA Training in Alaska (2027)"
-description: "2 open jobs in Alaska that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "1 open job in Alaska that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Alaska (2027)
 
 ## Jobs that train you in Alaska
 
-**2 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**1 open job, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Central Peninsula Hospital | [Certified Nursing Assistant (CNA) Apprentice](https://nursingjobs.now/jobs/central-peninsula-hospital/certified-nursing-assistant-cna-apprentice?utm_source=github&utm_medium=cna-training-list) | Soldotna, AK |  | Dec 14 |
 | Providence | [CNA Student Training Program - Seward](https://nursingjobs.now/jobs/providence/cna-student-training-program-seward?utm_source=github&utm_medium=cna-training-list) | Seward, AK | $18-$26.84/hr | Dec 4 |
 
 ## What the class may cost you

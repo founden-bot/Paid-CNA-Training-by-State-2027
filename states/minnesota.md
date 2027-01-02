@@ -1,16 +1,17 @@
 ---
 title: "Paid CNA Training in Minnesota (2027)"
-description: "4 open jobs in Minnesota that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
+description: "5 open jobs in Minnesota that hire you and train you as a nursing assistant, the state's training hours, exam, fee and pay. Updated every day."
 ---
 
 # Paid CNA Training in Minnesota (2027)
 
 ## Jobs that train you in Minnesota
 
-**4 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**5 open jobs, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mayo Clinic | [Patient Care Assistant - Part-Time - Paid Training Provided - PCA](https://nursingjobs.now/jobs/mayo-clinic/patient-care-assistant-part-time-paid-training-provided-pca?utm_source=github&utm_medium=cna-training-list) | Rochester, MN | $21.96-$29.02/hr | Jan 1 |
 | Cura Health | [Nurse Aide in Training - PAID TRAINING - No experience necessary](https://nursingjobs.now/jobs/cura-health/nurse-aide-in-training-paid-training-no-experience-necessary?utm_source=github&utm_medium=cna-training-list) | Long Prairie, Minnesota | $19.25/hr | Dec 31 |
 | Allina Health | [Nursing Assistant Academy](https://nursingjobs.now/jobs/allina-health/nursing-assistant-academy?utm_source=github&utm_medium=cna-training-list) | Minneapolis, MN | $20.00/hr | Dec 28 |
 | Cura Health | [Full-Time Evening Nursing Assistant in Training (NAT)](https://nursingjobs.now/jobs/cura-health/full-time-evening-nursing-assistant-in-training-nat?utm_source=github&utm_medium=cna-training-list) | Sauk Centre, Minnesota | $19.25/hr | Dec 30 |

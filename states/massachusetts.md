@@ -7,11 +7,11 @@ description: "8 open jobs in Massachusetts that hire you and train you as a nurs
 
 ## Jobs that train you in Massachusetts
 
-**8 open jobs, read Jan 1, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027. A student apprentice job is for people already in nursing school.
+**8 open jobs, read Jan 2, 2027.** "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027. A student apprentice job is for people already in nursing school.
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=cna-training-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Medford, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-medford-ma?utm_source=github&utm_medium=cna-training-list) | Medford, MA | $20.00-$27.00/hr | Dec 22 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Beverly, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-beverly-ma?utm_source=github&utm_medium=cna-training-list) | Beverly, MA | $20.00-$27.00/hr | Dec 22 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Boston, MA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-boston-ma?utm_source=github&utm_medium=cna-training-list) | Boston, MA | $20.00-$27.00/hr | Dec 18 |
